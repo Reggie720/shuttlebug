@@ -53,17 +53,18 @@ function stopHouseBreak(){
  if(b.focus?.isConnected)b.focus.focus();
 }
 function activeVideo(){return document.querySelector('.house-bumper video, .test-ad video')||$('player');}
-function showHouseBreak(done=()=>{},preview=false){
+function showHouseBreak(done=()=>{},preview=false,preRoll=false){
  const film=$('player');if(!film||houseBreak||document.querySelector('.test-ad'))return false;
  const wasPlaying=!film.paused&&!film.ended;film.pause();
  const finallyReady=window.SHUTTLEBUG_FINALLY_READY_AD;
- const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];if(finallyReady)clips.push(finallyReady);
+ const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];if(finallyReady&&!film.dataset.finallyReadyPreRoll)clips.push(finallyReady);
  const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;write('shuttle-bumper-next',(index+1)%clips.length);
- const isFinallyReady=Boolean(finallyReady&&clips[index]===finallyReady);
+ const selected=preRoll?finallyReady:clips[index];
+ const isFinallyReady=Boolean(finallyReady&&selected===finallyReady);
  const box=document.createElement('section');box.className='house-bumper';box.setAttribute('aria-label','Shuttlebug commercial break');
  const label=document.createElement('p');label.textContent=isFinallyReady?'FINALLY READY · SHUTTLEBUG HOUSE COMMERCIAL':'SHUTTLEBUG PROMO · OUR OWN MUSIC · NO PAID AD';
- const clip=document.createElement('video');clip.controls=true;clip.playsInline=true;clip.preload='auto';clip.src=clips[index];clip.style.width='100%';clip.volume=film.volume;clip.muted=film.muted;
- const skip=document.createElement('button');skip.textContent=preview?'Return to show':'Finish commercial break';
+ const clip=document.createElement('video');clip.controls=true;clip.playsInline=true;clip.preload='auto';clip.src=selected;clip.style.width='100%';clip.volume=film.volume;clip.muted=film.muted;
+ const skip=document.createElement('button');skip.textContent=preRoll?'Continue to movie':preview?'Return to show':'Finish commercial break';
  const status=document.createElement('p');status.setAttribute('role','status');status.textContent=isFinallyReady?'Playing the Finally Ready commercial.':'Playing a short Shuttlebug promo.';
  box.append(label,clip,skip,status);film.insertAdjacentElement('afterend',box);
  const tools=document.querySelector('.player-tools');houseBreak={film,clip,box,tools,display:film.style.display,toolsHidden:tools?.hidden,focus:document.activeElement};film.style.display='none';if(tools)tools.hidden=true;
@@ -87,6 +88,7 @@ function openTitle(id) {
  }
  v.onerror=()=>{const next=m.sources.findIndex((_,i)=>!tried.has(i)); if(next>=0){$('playStatus').textContent='Trying another video quality…';setSource(next,position(id));}else{$('playStatus').textContent='This stream could not load. Check your connection or try the official film link below.';}};
  v.onwaiting=()=>{$('playStatus').textContent='Buffering…';};
+ v.addEventListener('play',()=>{if($('player')===v)startFinallyReady(v);});
  v.onplaying=()=>{$('playStatus').textContent='Playing · '+m.sources[sourceIndex].label;};
  v.onpause=()=>{captureProgress();if($('playStatus'))$('playStatus').textContent='Paused. Your position is saved on this device.';};
  v.ontimeupdate=()=>{if(Date.now()-progressTimer>3000){captureProgress();progressTimer=Date.now();}};
@@ -95,7 +97,12 @@ function openTitle(id) {
  setSource(sourceIndex,resume);
 }
 function captureProgress() { const v=$('player'); if(v&&current&&Number.isFinite(v.duration)&&v.duration>0&&!v.ended){progress[current.id]={time:v.currentTime,duration:v.duration,completed:false};write('shuttle-progress',progress);} }
-function play() {if(document.querySelector('.house-bumper video, .test-ad video')){const ad=document.querySelector('.house-bumper video, .test-ad video');if(ad.paused)ad.play().catch(()=>{});else ad.pause();return;}const v=$('player');if(!v)return;if(window.ShuttleAds && !window.ShuttleAds.ready(v)){window.ShuttleAds.start(v);return;}if(v.paused)v.play().catch(()=>{if($('player')===v&&$('playStatus'))$('playStatus').textContent='Press Play in the video controls. If playback still fails, check your connection.';});else v.pause();}
+function startFinallyReady(v){
+ if(!window.SHUTTLEBUG_FINALLY_READY_AD||v.dataset.finallyReadyPreRoll||new URLSearchParams(location.search).get('ads')==='test')return false;
+ const started=showHouseBreak(()=>{if($('player')===v)v.play().catch(()=>{$('playStatus').textContent='Press Play to start the movie.';});},false,true);
+ if(started)v.dataset.finallyReadyPreRoll='true';return started;
+}
+function play() {if(document.querySelector('.house-bumper video, .test-ad video')){const ad=document.querySelector('.house-bumper video, .test-ad video');if(ad.paused)ad.play().catch(()=>{});else ad.pause();return;}const v=$('player');if(!v)return;if(window.ShuttleAds && !window.ShuttleAds.ready(v)){window.ShuttleAds.start(v);return;}if(v.paused&&startFinallyReady(v))return;if(v.paused)v.play().catch(()=>{if($('player')===v&&$('playStatus'))$('playStatus').textContent='Press Play in the video controls. If playback still fails, check your connection.';});else v.pause();}
 async function fullScreen(){const v=activeVideo();if(!v)return;try{if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();else notify('Use your browser’s full-screen control.');}catch{notify('Full screen is unavailable on this device.');}}
 async function cast(){const v=activeVideo();if(!v)return;try{if(v.webkitShowPlaybackTargetPicker)v.webkitShowPlaybackTargetPicker();else if(v.remote?.prompt)await v.remote.prompt();else notify('Use your browser’s Cast menu, screen mirroring, or HDMI.');}catch{notify('No receiver selected. Try the browser’s Cast menu or screen mirroring.');}}
 function licenses(){showDialog('<h2 id="detail-title">Film credits & licenses</h2><p>Independent open films, shown with their original credits. Their creators do not endorse Shuttlebug.</p>'+catalog.filter(playable).map(m=>`<div class="license-entry"><h3>${esc(m.title)}</h3>${credit(m)}</div>`).join(''));}
