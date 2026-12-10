@@ -29,6 +29,12 @@ for(const name of ['Deep_Bumper_10s_Quiet.mp4','Deep_Dance_10s.mp4']) {
  await p.locator('.house-bumper').waitFor({state:'detached',timeout:15000}).catch(async e=>{console.log('BUMPER STATE',await p.locator('.house-bumper video').evaluate(v=>({time:v.currentTime,duration:v.duration,paused:v.paused,seeking:v.seeking,ended:v.ended,ready:v.readyState,error:v.error?.message})));throw e;});
 }
 await p.locator('#player').evaluate(v=>v.dispatchEvent(new Event('ended')));
-await p.locator('.house-bumper').waitFor();await p.getByRole('button',{name:'Finish commercial break',exact:true}).click();
+await p.locator('.house-bumper').waitFor();
+if(await p.evaluate(()=>Boolean(window.SHUTTLEBUG_FINALLY_READY_AD))){
+  assert.match(await p.locator('.house-bumper').innerText(),/FINALLY READY/);
+  await p.waitForFunction(()=>document.querySelector('.house-bumper video')?.currentTime>0.2);
+  assert((await p.locator('.house-bumper video').evaluate(v=>v.videoWidth))>0);
+} 
+await p.getByRole('button',{name:'Finish commercial break',exact:true}).click();
 assert.match(await p.locator('#playStatus').innerText(),/Finished/);
 assert.deepEqual(errors,[]);await browser.close();console.log('PASS rights hold, real film decode, test pre/mid-roll decode, resume, media keys, fullscreen, Back, remote arrows, paid ads disabled',decoded);})().catch(e=>{console.error(e);process.exit(1)});
