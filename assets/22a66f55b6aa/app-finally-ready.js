@@ -58,7 +58,7 @@ function showHouseBreak(done=()=>{},preview=false,preRoll=false){
  const wasPlaying=!film.paused&&!film.ended;film.pause();
  const finallyReady=window.SHUTTLEBUG_FINALLY_READY_AD;
  const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];if(finallyReady&&!film.dataset.finallyReadyPreRoll)clips.push(finallyReady);
- const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;write('shuttle-bumper-next',(index+1)%clips.length);
+ const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;if(!preRoll)write('shuttle-bumper-next',(index+1)%clips.length);
  const selected=preRoll?finallyReady:clips[index];
  const isFinallyReady=Boolean(finallyReady&&selected===finallyReady);
  const box=document.createElement('section');box.className='house-bumper';box.setAttribute('aria-label','Shuttlebug commercial break');
