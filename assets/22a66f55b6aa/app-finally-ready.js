@@ -57,13 +57,14 @@ function showHouseBreak(done=()=>{},preview=false){
  const film=$('player');if(!film||houseBreak||document.querySelector('.test-ad'))return false;
  const wasPlaying=!film.paused&&!film.ended;film.pause();
  const finallyReady=window.SHUTTLEBUG_FINALLY_READY_AD;
- const clips=finallyReady?[finallyReady]:['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];
+ const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];if(finallyReady)clips.push(finallyReady);
  const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;write('shuttle-bumper-next',(index+1)%clips.length);
+ const isFinallyReady=Boolean(finallyReady&&clips[index]===finallyReady);
  const box=document.createElement('section');box.className='house-bumper';box.setAttribute('aria-label','Shuttlebug commercial break');
- const label=document.createElement('p');label.textContent=finallyReady?'FINALLY READY · SHUTTLEBUG HOUSE COMMERCIAL':'SHUTTLEBUG PROMO · OUR OWN MUSIC · NO PAID AD';
+ const label=document.createElement('p');label.textContent=isFinallyReady?'FINALLY READY · SHUTTLEBUG HOUSE COMMERCIAL':'SHUTTLEBUG PROMO · OUR OWN MUSIC · NO PAID AD';
  const clip=document.createElement('video');clip.controls=true;clip.playsInline=true;clip.preload='auto';clip.src=clips[index];clip.style.width='100%';clip.volume=film.volume;clip.muted=film.muted;
  const skip=document.createElement('button');skip.textContent=preview?'Return to show':'Finish commercial break';
- const status=document.createElement('p');status.setAttribute('role','status');status.textContent=finallyReady?'Playing the Finally Ready commercial.':'Playing a short Shuttlebug promo.';
+ const status=document.createElement('p');status.setAttribute('role','status');status.textContent=isFinallyReady?'Playing the Finally Ready commercial.':'Playing a short Shuttlebug promo.';
  box.append(label,clip,skip,status);film.insertAdjacentElement('afterend',box);
  const tools=document.querySelector('.player-tools');houseBreak={film,clip,box,tools,display:film.style.display,toolsHidden:tools?.hidden,focus:document.activeElement};film.style.display='none';if(tools)tools.hidden=true;
  const b=houseBreak;const finish=()=>{if(houseBreak!==b)return;stopHouseBreak();done();if(preview&&wasPlaying&&$('player')===film)film.play().catch(()=>{});};
