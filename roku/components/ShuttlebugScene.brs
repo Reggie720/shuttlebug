@@ -420,10 +420,12 @@ sub showTestAd()
     clip = CreateObject("roSGNode", "ContentNode")
     m.adLabel.text = "TEST ADVERTISEMENT - NO PAID REVENUE"
     clip.url = "pkg:/media/test-commercial.mp4"
-    if m.adPending = "house1" or m.adPending = "house2"
+    if m.adPending = "house1"
+        m.adLabel.text = "SHUTTLEBUG MUSIC PROMO"
+        clip.url = "pkg:/media/shuttlebug-music-promo.mp4"
+    else if m.adPending = "house2"
         m.adLabel.text = "FINALLY READY COMMERCIAL"
-        clip.url = "pkg:/media/finally-ready-ad.mp4"
-        if m.adPending = "house2" then clip.url = "pkg:/media/finally-ready-ad-v2.mp4"
+        clip.url = "pkg:/media/finally-ready-ad-v2.mp4"
     end if
     clip.streamFormat = "mp4"
     m.adVideo.content = clip

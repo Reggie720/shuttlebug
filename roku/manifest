@@ -1,7 +1,7 @@
 title=Shuttlebug
 major_version=0
 minor_version=3
-build_version=4
+build_version=5
 ui_resolutions=fhd
 splash_screen_hd=pkg:/images/splash-hd.png
 splash_screen_sd=pkg:/images/splash-sd.png
