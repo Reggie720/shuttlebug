@@ -35,7 +35,7 @@ print(f'PASS package structure, SceneGraph script links, {len(items)} cleared ti
 
 assert 'm.mode = "resumingAfterAd"' in scene
 assert 'm.top.SetFocus(true)' in scene
-assert 'duration="12"' in (root/'components/ShuttlebugScene.xml').read_text()
+assert 'duration="30"' in (root/'components/ShuttlebugScene.xml').read_text()
 assert 'onLocalAdState' in scene and 'm.adVideo.control = "stop"' in scene
 
 source_catalog=json.loads((repo/'catalog.js').read_text().split('=',1)[1].rstrip(';\n'))

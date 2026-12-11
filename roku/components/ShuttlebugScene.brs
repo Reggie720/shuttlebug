@@ -340,12 +340,16 @@ sub beginSession()
     m.mode = "video"
     m.sourceIndex = 0
     m.midDone = false
+    m.programBreak = 0
+    while m.programBreak < 3 and m.resumeAt >= m.current.duration * (m.programBreak + 1) / 4
+        m.programBreak++
+    end while
     m.lastPosition = m.resumeAt
     m.lastSaved = m.resumeAt
     if m.testAds
         requestTestAd("preroll")
     else
-        startFilm()
+        requestTestAd("house2")
     end if
 end sub
 
@@ -380,6 +384,16 @@ sub onPosition()
         m.midDone = true
         m.resumeAt = m.lastPosition
         requestTestAd("midroll")
+    else if not m.testAds and m.video.state = "playing" and m.current.duration > 0 and m.programBreak < 3
+        if m.lastPosition >= m.current.duration * (m.programBreak + 1) / 4
+            m.programBreak++
+            m.resumeAt = m.lastPosition
+            if m.programBreak = 2
+                requestTestAd("house2")
+            else
+                requestTestAd("house1")
+            end if
+        end if
     end if
 end sub
 
@@ -404,7 +418,13 @@ sub showTestAd()
     m.adLabel.visible = true
     m.adVideo.visible = true
     clip = CreateObject("roSGNode", "ContentNode")
+    m.adLabel.text = "TEST ADVERTISEMENT - NO PAID REVENUE"
     clip.url = "pkg:/media/test-commercial.mp4"
+    if m.adPending = "house1" or m.adPending = "house2"
+        m.adLabel.text = "FINALLY READY COMMERCIAL"
+        clip.url = "pkg:/media/finally-ready-ad.mp4"
+        if m.adPending = "house2" then clip.url = "pkg:/media/finally-ready-ad-v2.mp4"
+    end if
     clip.streamFormat = "mp4"
     m.adVideo.content = clip
     m.top.SetFocus(true)
