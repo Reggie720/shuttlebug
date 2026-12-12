@@ -190,7 +190,7 @@ sub onNavigation()
         m.navigation.SetFocus(true)
         return
     else
-        showMessage("Shuttlebug - A-Haul Entertainment", "Developer preview. Not published or monetized. Favorites and progress stay in this Roku device's registry. Rights verification contacts Shuttlebug; video hosts receive normal connection information. Test ads are optional unpaid house commercials. No account or payment required. Privacy: https://shuttlebug.onrender.com/privacy.html  Support: ahogentertainment@gmail.com")
+        showMessage("Shuttlebug - A Hog Entertainment", "Developer preview. Not published or monetized. Favorites and progress stay in this Roku device's registry. Rights verification contacts Shuttlebug; video hosts receive normal connection information. Test ads are optional unpaid house commercials. No account or payment required. Privacy: https://shuttlebug.onrender.com/privacy.html  Support: ahogentertainment@gmail.com")
         return
     end if
     if m.filtered.Count() > 0 then m.movies.SetFocus(true)
