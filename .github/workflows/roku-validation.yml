@@ -4,7 +4,7 @@ on:
     paths: ['roku/**', 'catalog.js', 'compliance/rights-register.json', '.github/workflows/roku-validation.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -13,14 +13,28 @@ jobs:
         working-directory: roku
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
           cache-dependency-path: roku/package-lock.json
+      - run: npm audit fix --package-lock-only --ignore-scripts
       - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=moderate
       - run: npm run build
       - run: npm test
+      - name: Commit refreshed dependency lockfile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json
+          if ! git diff --cached --quiet; then
+            git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)" push origin HEAD:${GITHUB_REF_NAME} --force-with-lease
+          fi
       - name: Check generated catalog is current
         run: git diff --exit-code -- data
       - uses: actions/upload-artifact@v4
