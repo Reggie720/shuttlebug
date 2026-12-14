@@ -10,8 +10,8 @@ const $=s=>w.document.querySelector(s),all=s=>[...w.document.querySelectorAll(s)
 function click(s){assert($(s),'Missing '+s);$(s).click()}
 function run(s){return vm.runInContext(s,context)}
 function route(page){run(`page=${JSON.stringify(page)};genre='All';render()`)}
-route('Movies');assert.equal(all('.browse-grid .tile').length,17);
-assert.equal(all('[data-category="feature"] .tile').length,3);assert.equal(all('[data-category="documentary"] .tile').length,4);assert.equal(all('[data-category="short"] .tile').length,10);
+route('Movies');assert.equal(all('.browse-grid .tile').length,19);
+assert.equal(all('[data-category="feature"] .tile').length,3);assert.equal(all('[data-category="documentary"] .tile').length,4);assert.equal(all('[data-category="short"] .tile').length,12);
 assert.equal(all('[data-category="feature"] [data-title="spring"]').length,0);assert.equal(all('[data-category="short"] [data-title="spring"]').length,1);assert.equal(all('[data-category="documentary"] [data-title="dominion"]').length,1);
 assert.equal(new Set(all('.browse-grid .tile').map(t=>t.dataset.title)).size,17);
 route('TV');const nasaTile=$('[data-title="nasa-neowise"]');assert.match(nasaTile.textContent,/Series episode/);assert(!/Open film|Feature film|Short film/.test(nasaTile.textContent));route('Movies');
@@ -23,7 +23,7 @@ click('#saveMovie');assert.equal(JSON.parse(w.localStorage.getItem('shuttle-list
 route('My List');assert.equal(all('.tile').length,1);click('.tile');click('#saveMovie');click('[data-action="close"]');route('My List');assert.equal(all('.tile').length,0);
 route('Originals');assert.equal(all('.tile').length,0);assert.equal($('#player'),null);assert.match($('#content').textContent,/No originals available/);
 route('Settings');click('[data-action="tv"]');assert(w.document.body.classList.contains('tv-mode'));assert.equal(w.localStorage.getItem('shuttle-tv'),'true');click('[data-action="tv"]');assert(!w.document.body.classList.contains('tv-mode'));
-click('[data-action="licenses"]');assert.equal(all('.license-entry').length,35);click('[data-action="close"]');
+click('[data-action="licenses"]');assert.equal(all('.license-entry').length,37);click('[data-action="close"]');
 run('licenses();privacy()');assert.match($('#details').textContent,/Privacy & advertising/);click('[data-action="allow-ads"]');assert.equal(w.localStorage.getItem('shuttle-ads'),'"allowed"');assert.equal($('#adsense-script'),null);assert($('#advertisement').hidden);
 run("progress={bbb:{time:42,duration:596}};render()");route('Home');assert.match($('#content').textContent,/Continue Watching/);route('Settings');click('[data-action="clear"]');assert.equal(w.localStorage.getItem('shuttle-progress'),'{}');
 run(`window.SHUTTLEBUG_CONFIG.sponsor={name:'Test sponsor',message:'Test creative',url:'https://example.com'};renderAds()`);assert(!$('#advertisement').hidden);assert.equal($('#advertisement a').rel,'sponsored noopener');assert.match($('#advertisement').textContent,/ADVERTISEMENT/);
