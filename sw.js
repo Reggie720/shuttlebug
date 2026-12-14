@@ -1,7 +1,7 @@
 const RELEASE = '22a66f55b6aa';
 const CACHE = 'shuttlebug-' + RELEASE;
 const ENTRY = `/releases/${RELEASE}/index.html`;
-const SHELL = ['/', '/index.html', ENTRY, `/assets/${RELEASE}/styles.css`, `/assets/${RELEASE}/app.js`, `/assets/${RELEASE}/catalog.js`, '/manifest.json', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/maskable-512.png', '/icons/apple-touch-icon.png', '/icons/icon.svg'];
+const SHELL = ['/', '/index.html', ENTRY, `/assets/${RELEASE}/styles.css`, `/assets/${RELEASE}/app-cheerioo-three-spots.js`, `/assets/${RELEASE}/catalog-open-shorts.js`, '/manifest.json', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/maskable-512.png', '/icons/apple-touch-icon.png', '/icons/icon.svg'];
 const SHELL_PATHS = new Set(SHELL.map(path => new URL(path, self.location.origin).pathname));
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(path => new Request(path, {cache:'reload'})))).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('shuttlebug-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
