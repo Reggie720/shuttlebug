@@ -8,6 +8,6 @@
   },
   "devDependencies": {
     "brighterscript": "0.73.8",
-    "brs": "0.45.0"
+    "@rokucommunity/brs": "0.47.6"
   }
 }
