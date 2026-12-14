@@ -20,6 +20,7 @@ jobs:
           node-version: '22'
           cache: npm
           cache-dependency-path: roku/package-lock.json
+      - run: npm install --package-lock-only --ignore-scripts --no-audit
       - run: npm audit fix --package-lock-only --ignore-scripts
       - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=moderate
