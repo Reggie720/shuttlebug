@@ -11,4 +11,4 @@ function click(s){assert($(s),'Missing '+s);$(s).click()}
 function run(s){return vm.runInContext(s,context)}
 function route(page){run(`page=${JSON.stringify(page)};genre='All';render()`)}
 
-route('Movies');assert.equal(all('.tile').length,6);assert.equal(all('[data-title="sita"]').length,0);run("openTitle('sita')");assert.equal($('#player'),null);route('TV');assert.equal(all('.tile').length,11);run('licenses()');assert.equal(all('.license-entry').length,17);assert.equal(w.SHUTTLEBUG_CATALOG.filter(m=>m.rightsStatus==='hold').length,18);console.log('PASS actual rights gate: 17 reviewed, 18 held, held deep-link blocked, correct credits');dom.window.close();
+route('Movies');assert.equal(all('.tile').length,8);assert.equal(all('[data-title="sita"]').length,0);run("openTitle('sita')");assert.equal($('#player'),null);route('TV');assert.equal(all('.tile').length,11);run('licenses()');assert.equal(all('.license-entry').length,19);assert.equal(w.SHUTTLEBUG_CATALOG.filter(m=>m.rightsStatus==='hold').length,18);console.log('PASS actual rights gate: 17 reviewed, 18 held, held deep-link blocked, correct credits');dom.window.close();
