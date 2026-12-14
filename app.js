@@ -45,6 +45,13 @@ function render() {
  document.title=`Shuttlebug — ${page==='TV'?'TV Shows':page}`;
 }
 function settings() { return `<section><h1>Settings</h1><p class="page-intro">Your watchlist and viewing progress stay on this device.</p><div class="settings-card"><h2>Install Shuttlebug</h2><button class="primary" data-action="install">${matchMedia('(display-mode: standalone)').matches?'App installed':'Add to home screen'}</button><p>Android: open this site in Chrome, then choose Install app or Add to Home screen from the browser menu.</p><p>iPhone or iPad: open in Safari → Share → Add to Home Screen → Open as Web App.</p><p class="help">The app opens to Home. An internet connection is required for movies.</p></div><div class="settings-card"><h2>Watch on television</h2><button data-action="tv" aria-pressed="${document.body.classList.contains('tv-mode')}">${document.body.classList.contains('tv-mode')?'Turn off TV layout':'Turn on TV layout'}</button><p>Open shuttlebug.onrender.com in a compatible TV browser. Use the remote’s arrows and OK button to browse; Back or Escape closes a film.</p><p>Use Cast / AirPlay in a film’s player when your browser offers it, or use your phone’s screen mirroring. HDMI also works.</p><p class="help">TV browsers and casting support vary. Native Roku, Fire TV, Android TV and Apple TV store apps are not included.</p></div><div class="settings-card"><h2>Your data</h2><div class="toolbar"><button data-action="export">Download watchlist backup</button><button data-action="clear">Clear viewing progress</button><button data-action="privacy">Privacy & advertising</button><button data-action="licenses">Film credits & licenses</button></div><p class="help">No account needed. Device storage may be cleared by your browser; backups preserve a readable copy.</p></div><div class="settings-card"><h2>Advertising</h2><p>${adConfigured()?'Optional display advertising is configured. Manage your choice in Privacy & advertising.':window.SHUTTLEBUG_CONFIG?.sponsor?'Shuttlebug has a direct sponsor.':'No paid ads are running yet.'}</p><p>Watching is free. Sponsor and ad placements are always labeled.</p></div></section>`; }
+const finallyReadySpots=['/originals/finally-ready-ad-v2.mp4'];
+const commercialRotation=[
+ {src:finallyReadySpots[0],brand:'Finally Ready'},
+ {src:'/originals/Deep_Bumper_10s_Quiet.mp4',brand:'Shuttlebug Music'}
+];
+if(window.SHUTTLEBUG_CHEERIOO_AD)commercialRotation.push({src:window.SHUTTLEBUG_CHEERIOO_AD,brand:'CheeriOo'});
+function scheduledCommercial(spot){return commercialRotation[spot%commercialRotation.length];}
 let houseBreak=null;
 function stopHouseBreak(){
  const b=houseBreak;if(!b)return;houseBreak=null;clearTimeout(b.timer);
@@ -53,20 +60,24 @@ function stopHouseBreak(){
  if(b.focus?.isConnected)b.focus.focus();
 }
 function activeVideo(){return document.querySelector('.house-bumper video, .test-ad video')||$('player');}
-function showHouseBreak(done=()=>{},preview=false){
+function showHouseBreak(done=()=>{},preview=false,placement='',spot=0,skipBreak=null){
  const film=$('player');if(!film||houseBreak||document.querySelector('.test-ad'))return false;
  const wasPlaying=!film.paused&&!film.ended;film.pause();
- const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];
- const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;write('shuttle-bumper-next',(index+1)%clips.length);
+ const finallyReady=finallyReadySpots[spot % finallyReadySpots.length];
+ const clips=['/originals/Deep_Bumper_10s_Quiet.mp4','/originals/Deep_Dance_10s.mp4'];if(finallyReady&&!film.dataset.finallyReadyPreRoll)clips.push(finallyReady);
+ const index=Math.max(0,Number(read('shuttle-bumper-next',0))||0)%clips.length;if(!placement)write('shuttle-bumper-next',(index+1)%clips.length);
+ const scheduled=placement?scheduledCommercial(spot):null;
+ const selected=scheduled?scheduled.src:clips[index];
+ const isFinallyReady=finallyReadySpots.includes(selected);
  const box=document.createElement('section');box.className='house-bumper';box.setAttribute('aria-label','Shuttlebug commercial break');
- const label=document.createElement('p');label.textContent='SHUTTLEBUG PROMO · OUR OWN MUSIC · NO PAID AD';
- const clip=document.createElement('video');clip.controls=true;clip.playsInline=true;clip.preload='auto';clip.src=clips[index];clip.style.width='100%';clip.volume=film.volume;clip.muted=film.muted;
- const skip=document.createElement('button');skip.textContent=preview?'Return to show':'Finish commercial break';
- const status=document.createElement('p');status.setAttribute('role','status');status.textContent='Playing a short Shuttlebug promo.';
+ const label=document.createElement('p');label.textContent=scheduled?scheduled.brand.toUpperCase()+' · HOUSE COMMERCIAL':isFinallyReady?'FINALLY READY · SHUTTLEBUG HOUSE COMMERCIAL':'SHUTTLEBUG PROMO · OUR OWN MUSIC · NO PAID AD';
+ const clip=document.createElement('video');clip.controls=true;clip.playsInline=true;clip.preload='auto';clip.src=selected;clip.style.width='100%';clip.volume=film.volume;clip.muted=film.muted;
+ const skip=document.createElement('button');skip.textContent=placement==='during'?'Continue watching':placement?'Continue to movie':preview?'Return to show':'Finish commercial break';
+ const status=document.createElement('p');status.setAttribute('role','status');status.textContent=scheduled?'Playing the '+scheduled.brand+' commercial.':isFinallyReady?'Playing the Finally Ready commercial.':'Playing a short Shuttlebug promo.';
  box.append(label,clip,skip,status);film.insertAdjacentElement('afterend',box);
  const tools=document.querySelector('.player-tools');houseBreak={film,clip,box,tools,display:film.style.display,toolsHidden:tools?.hidden,focus:document.activeElement};film.style.display='none';if(tools)tools.hidden=true;
  const b=houseBreak;const finish=()=>{if(houseBreak!==b)return;stopHouseBreak();done();if(preview&&wasPlaying&&$('player')===film)film.play().catch(()=>{});};
- skip.onclick=finish;clip.onended=clip.onerror=finish;clip.ontimeupdate=()=>{if(!clip.seeking&&Number.isFinite(clip.duration)&&clip.currentTime>=clip.duration-0.08)finish();};b.timer=setTimeout(finish,30000);skip.focus();
+ skip.onclick=skipBreak?()=>{if(houseBreak!==b)return;stopHouseBreak();skipBreak();}:finish;clip.onended=clip.onerror=finish;clip.ontimeupdate=()=>{if(!clip.seeking&&Number.isFinite(clip.duration)&&clip.currentTime>=clip.duration-0.08)finish();};b.timer=setTimeout(finish,30000);skip.focus();
  clip.play().catch(()=>{if(houseBreak===b)status.textContent='Press Play in this promo’s video controls, or return to the show.';});return true;
 }
 function showDialog(html) { if($('modal').open) { stopHouseBreak(); captureProgress(); if(window.ShuttleAds)window.ShuttleAds.stop(); const previous=$('player'); if(previous){previous.onwaiting=previous.onplaying=previous.onpause=previous.onerror=previous.onended=previous.onloadedmetadata=previous.ontimeupdate=null;previous.pause();previous.removeAttribute('src');previous.load();} $('modal').close(); } opener=document.activeElement; $('details').innerHTML=html; $('modal').showModal(); }
@@ -85,15 +96,42 @@ function openTitle(id) {
  }
  v.onerror=()=>{const next=m.sources.findIndex((_,i)=>!tried.has(i)); if(next>=0){$('playStatus').textContent='Trying another video quality…';setSource(next,position(id));}else{$('playStatus').textContent='This stream could not load. Check your connection or try the official film link below.';}};
  v.onwaiting=()=>{$('playStatus').textContent='Buffering…';};
- v.onplaying=()=>{$('playStatus').textContent='Playing · '+m.sources[sourceIndex].label;};
+ v.addEventListener('play',()=>{if($('player')===v)startFinallyReady(v);});
+ v.onplaying=()=>{if(startFinallyReady(v))return;$('playStatus').textContent='Playing · '+m.sources[sourceIndex].label;};
  v.onpause=()=>{captureProgress();if($('playStatus'))$('playStatus').textContent='Paused. Your position is saved on this device.';};
- v.ontimeupdate=()=>{if(Date.now()-progressTimer>3000){captureProgress();progressTimer=Date.now();}};
+ let lastMovieTime=null;
+ v.ontimeupdate=()=>{const previous=lastMovieTime;lastMovieTime=v.currentTime;if(Date.now()-progressTimer>3000){captureProgress();progressTimer=Date.now();}maybePlayProgramBreak(v,previous);};
  v.onended=()=>{progress[id]={time:0,duration:v.duration,completed:true};write('shuttle-progress',progress);const finish=()=>{if($('player')!==v)return;const next=catalog.filter(x=>m.series&&x.series===m.series&&x.episode>m.episode&&playable(x)).sort((a,b)=>a.episode-b.episode)[0];$('playStatus').textContent='Finished. Thanks for watching.';if(next){const b=document.createElement('button');b.textContent='Next: '+next.title;b.dataset.title=next.id;$('playStatus').append(document.createElement('br'),b);}};if(v.dataset.houseBreakDone==='true'){finish();return;}v.dataset.houseBreakDone='true';if(window.ShuttleAds)window.ShuttleAds.stop();$('playStatus').textContent='Film and credits finished. Shuttlebug commercial break.';if(!showHouseBreak(finish))finish();};
  $('quality').onchange=()=>{tried=new Set();setSource(Number($('quality').value),v.currentTime,!v.paused);};
  setSource(sourceIndex,resume);
 }
 function captureProgress() { const v=$('player'); if(v&&current&&Number.isFinite(v.duration)&&v.duration>0&&!v.ended){progress[current.id]={time:v.currentTime,duration:v.duration,completed:false};write('shuttle-progress',progress);} }
-function play() {if(document.querySelector('.house-bumper video, .test-ad video')){const ad=document.querySelector('.house-bumper video, .test-ad video');if(ad.paused)ad.play().catch(()=>{});else ad.pause();return;}const v=$('player');if(!v)return;if(window.ShuttleAds && !window.ShuttleAds.ready(v)){window.ShuttleAds.start(v);return;}if(v.paused)v.play().catch(()=>{if($('player')===v&&$('playStatus'))$('playStatus').textContent='Press Play in the video controls. If playback still fails, check your connection.';});else v.pause();}
+function playCommercialSequence(v,first){
+ const resume=()=>{if($('player')===v)v.play().catch(()=>{$('playStatus').textContent='Press Play to continue watching.';});};
+ let offset=0;
+ const next=()=>{
+  if($('player')!==v)return false;
+  if(offset>=commercialRotation.length){resume();return false;}
+  return showHouseBreak(()=>{next();},false,'during',first+offset++,resume);
+ };
+ return next();
+}
+function maybePlayProgramBreak(v,previous){
+ if(v.paused||v.seeking||v.ended||!Number.isFinite(v.duration)||v.duration<=0||previous===null||new URLSearchParams(location.search).get('ads')==='test')return;
+ const now=v.currentTime;
+ if(now-previous>Math.max(2,v.playbackRate*2))return;
+ const played=Number(v.dataset.finallyReadyBreaks)||0;
+ const slot=[.25,.5,.75].findIndex((fraction,i)=>!(played&(1<<i))&&previous<v.duration*fraction&&now>=v.duration*fraction);
+ if(slot<0)return;
+ const started=playCommercialSequence(v,slot);
+ if(started)v.dataset.finallyReadyBreaks=String(played|(1<<slot));
+}
+function startFinallyReady(v){
+ if(v.dataset.finallyReadyPreRoll||new URLSearchParams(location.search).get('ads')==='test')return false;
+ const started=showHouseBreak(()=>{if($('player')===v)v.play().catch(()=>{$('playStatus').textContent='Press Play to start the movie.';});},false,'before',0);
+ if(started)v.dataset.finallyReadyPreRoll='true';return started;
+}
+function play() {if(document.querySelector('.house-bumper video, .test-ad video')){const ad=document.querySelector('.house-bumper video, .test-ad video');if(ad.paused)ad.play().catch(()=>{});else ad.pause();return;}const v=$('player');if(!v)return;if(window.ShuttleAds && !window.ShuttleAds.ready(v)){window.ShuttleAds.start(v);return;}if(v.paused&&startFinallyReady(v))return;if(v.paused)v.play().catch(()=>{if($('player')===v&&$('playStatus'))$('playStatus').textContent='Press Play in the video controls. If playback still fails, check your connection.';});else v.pause();}
 async function fullScreen(){const v=activeVideo();if(!v)return;try{if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();else notify('Use your browser’s full-screen control.');}catch{notify('Full screen is unavailable on this device.');}}
 async function cast(){const v=activeVideo();if(!v)return;try{if(v.webkitShowPlaybackTargetPicker)v.webkitShowPlaybackTargetPicker();else if(v.remote?.prompt)await v.remote.prompt();else notify('Use your browser’s Cast menu, screen mirroring, or HDMI.');}catch{notify('No receiver selected. Try the browser’s Cast menu or screen mirroring.');}}
 function licenses(){showDialog('<h2 id="detail-title">Film credits & licenses</h2><p>Independent open films, shown with their original credits. Their creators do not endorse Shuttlebug.</p>'+catalog.filter(playable).map(m=>`<div class="license-entry"><h3>${esc(m.title)}</h3>${credit(m)}</div>`).join(''));}
