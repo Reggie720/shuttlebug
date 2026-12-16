@@ -38,7 +38,7 @@ Deep-link IDs: bbb / movie, bbs1 / episode. Cold launch uses /launch/dev; warm i
 
 | Field | Value |
 |---|---|
-| Name / operator | Shuttlebug / A Hog Entertainment |
+| Name / operator | Shuttlebug / A-HOGG Entertainment |
 | App type | Video |
 | Sign-in / customer payments | None |
 | Website / Learn more | https://shuttlebug.onrender.com/ |
@@ -58,7 +58,7 @@ Short description (under 300 characters):
 Watch free independent films, animation and documentary series on Shuttlebug. Browse titles, search, save favorites and resume watching. No subscription or account required. Available programming may change.
 
 Long description (under 1,500 characters):
-Shuttlebug, operated by A Hog Entertainment, brings together a curated selection of authorized independent films, animated shorts and documentary episodes. Discover programming in poster rows, browse television series and available episodes, search by title or series, save favorites and pick up from a saved viewing position. Favorites, progress and recently watched titles stay on your Roku device. No Shuttlebug account or subscription is required. Internet access is required for streaming. Programming, captions and availability vary by title. Current developer test commercials are unpaid demonstrations; paid advertising is not yet active. Commercial catalog expansion and public availability depend on licensing and platform approval.
+Shuttlebug, operated by A-HOGG Entertainment, brings together a curated selection of authorized independent films, animated shorts and documentary episodes. Discover programming in poster rows, browse television series and available episodes, search by title or series, save favorites and pick up from a saved viewing position. Favorites, progress and recently watched titles stay on your Roku device. No Shuttlebug account or subscription is required. Internet access is required for streaming. Programming, captions and availability vary by title. Current developer test commercials are unpaid demonstrations; paid advertising is not yet active. Commercial catalog expansion and public availability depend on licensing and platform approval.
 
 Preserve saved listing artwork. Use authentic captures for screenshot requirements; branding/concept images are not evidence of the running app. Do not add unlicensed programming.
 
@@ -73,7 +73,7 @@ Shuttlebug (app 895785) has a remaining static-analysis finding for roInput supp
 A 0.3.3 source update aligns event forwarding with the SGDEX reference sample and validates launch/input argument maps consistently. It has not yet been signed, submitted or verified on hardware. Please identify the specific missing pattern or behavior behind the finding, or advise how to submit runtime evidence for review if the finding persists after the next signed upload.
 
 Thank you,
-Reginald Lawson — A Hog Entertainment
+Reginald Lawson — A-HOGG Entertainment
 ahogentertainment@gmail.com
 
 Do not send automatically. Update this draft with the actual latest package/version and results before the owner approves contacting support. Never attach a signing password.
