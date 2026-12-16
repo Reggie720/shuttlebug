@@ -1,6 +1,6 @@
 # Shuttlebug Roku
 
-A Hog Entertainment · Developer build 0.3.0 · Public store approval pending.
+A-HOGG Entertainment · Developer build 0.3.0 · Public store approval pending.
 
 The existing SceneGraph application now uses a featured artwork banner and horizontal poster shelves. It retains the same live rights gate, native film playback, optional unpaid test ads, search, favorites and device registry bookmarks. Website code is unchanged.
 
