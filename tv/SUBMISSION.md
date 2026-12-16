@@ -1,6 +1,6 @@
 # Shuttlebug LG submission preparation — 2026-11-19
 
-Publisher: A Hog Entertainment. Support: ahogentertainment@gmail.com.
+Publisher: A-HOGG Entertainment. Support: ahogentertainment@gmail.com.
 App ID: com.ahogentertainment.shuttlebug. Version: 0.1.0.
 Package: packages/com.ahogentertainment.shuttlebug_0.1.0_all.ipk.
 
@@ -11,7 +11,7 @@ Target initial evaluation: webOS 22 and newer. Earlier models are not claimed su
 ## Listing draft
 Title: Shuttlebug
 Short description: Independent movies and series, free to watch.
-Description: Discover credited independent films and documentary series with Shuttlebug from A Hog Entertainment. Browse with your TV remote, save favorites and resume watching on the same device. Available titles and playback compatibility vary. Internet required. Commercial catalog expansion is pending licensing agreements. No subscription required.
+Description: Discover credited independent films and documentary series with Shuttlebug from A-HOGG Entertainment. Browse with your TV remote, save favorites and resume watching on the same device. Available titles and playback compatibility vary. Internet required. Commercial catalog expansion is pending licensing agreements. No subscription required.
 Privacy: https://shuttlebug.onrender.com/privacy.html
 Terms: https://shuttlebug.onrender.com/terms.html
 Category proposal: Entertainment. Price: Free.
