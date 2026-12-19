@@ -33,6 +33,12 @@ with zipfile.ZipFile(root/'packages/Shuttlebug_Roku_Developer.zip') as z:
  for name in z.namelist():assert not name.startswith(('node_modules/','roku/')) and '..' not in name
 print(f'PASS package structure, SceneGraph script links, {len(items)} cleared titles, held-title exclusion, rights snapshot and unpaid local test creative')
 
+assert 'startFilm()' in scene.split('sub beginSession()',1)[1].split('sub startFilm()',1)[0]
+assert 'm.programBreak < 2' in scene and '/ 3' in scene
+assert 'm.adQueue = HouseAdQueue()' in scene
+assert 'm.adQueueIndex < m.adQueue.Count()' in scene
+assert 'requestTestAd("preroll")' not in scene
+assert 'function HouseAdQueue() as object' in (root/'source/Logic.brs').read_text()
 assert 'm.mode = "resumingAfterAd"' in scene
 assert 'm.top.SetFocus(true)' in scene
 assert 'duration="30"' in (root/'components/ShuttlebugScene.xml').read_text()
