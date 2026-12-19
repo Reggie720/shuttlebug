@@ -1471,7 +1471,7 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain (no notice). Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification. The selected Archive download is explicitly labeled H.264.",
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright notice was absent. The selected source is the H.264 MP4, not the 512kb alternate. Cleared for US distribution; non-US territories require separate review. Roku device playback still needs owner testing.",
     "legacyClassicReview": true
   },
   {
@@ -1504,7 +1504,7 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification. The selected Archive download is explicitly labeled H.264.",
+    "rightsReviewNote": "Internet Archive identifies the 1946 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. The selected source is the H.264 MP4. Cleared for US distribution; non-US territories require separate review. Roku device playback still needs owner testing.",
     "legacyClassicReview": true
   },
   {
@@ -1537,7 +1537,7 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification. The selected Archive download is explicitly labeled H.264.",
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. The selected source is the H.264 MP4, not the 512kb alternate. Cleared for US distribution; non-US territories require separate review. Roku device playback still needs owner testing.",
     "legacyClassicReview": true
   },
   {
@@ -1570,7 +1570,7 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification. The selected Archive download is explicitly labeled H.264.",
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. The selected source is the H.264 MP4, not the 512kb alternate. Cleared for US distribution; non-US territories require separate review. Roku device playback still needs owner testing.",
     "legacyClassicReview": true
   },
   {
