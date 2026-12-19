@@ -1020,5 +1020,35 @@
     "source": "https://archive.org/details/gang_bullets",
     "credit": "Gang Bullets \u00b7 Directed by Lambert Hillyer \u00b7 Monogram Pictures",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "sagebrush-trail-1933",
+    "title": "Sagebrush Trail",
+    "description": "Wrongly imprisoned for murder, John Brant escapes west and joins an outlaw gang, only to discover the real killer is among them.",
+    "genre": "Western",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1933,
+    "duration": 3240,
+    "sources": [
+      {
+        "url": "https://archive.org/download/SagebrushTrail/SagebrushTrail.mp4",
+        "format": "mp4",
+        "label": "H.264 MP4"
+      }
+    ],
+    "image": "https://archive.org/download/SagebrushTrail/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Yakima_Canutt_stunt_in_Sagebrush_Trail.png",
+    "source": "https://archive.org/details/SagebrushTrail",
+    "credit": "Sagebrush Trail \u00b7 Directed by Armand Schaefer \u00b7 Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
