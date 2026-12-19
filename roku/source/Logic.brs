@@ -162,6 +162,21 @@ function HomeShelves(items as object, favorites as object, progress as object, h
         end if
     end for
     AddShelf(rows,"Newly Added Movies",newly)
+    newlyAddedEpisodes = []
+    for each item in items
+        if item.kind = "TV" and item.added <> invalid and item.added <> ""
+            newlyAddedEpisodes.Push(item)
+            position = newlyAddedEpisodes.Count() - 1
+            while position > 0
+                if newlyAddedEpisodes[position].added <= newlyAddedEpisodes[position-1].added then exit while
+                previous = newlyAddedEpisodes[position-1]
+                newlyAddedEpisodes[position-1] = newlyAddedEpisodes[position]
+                newlyAddedEpisodes[position] = previous
+                position--
+            end while
+        end if
+    end for
+    AddShelf(rows,"Newly Added Episodes",newlyAddedEpisodes)
     for each genre in ["Action","Comedy","Drama","Documentary","Family","Animation","Adventure","Fantasy","Sci-fi"]
         titles = []
         for each item in movies
