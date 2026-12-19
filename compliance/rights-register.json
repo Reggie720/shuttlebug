@@ -547,5 +547,44 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "credit": "Lady Gangster · Directed by Robert Florey · Warner Bros. Pictures",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "dawn-rider-1935",
+    "title": "The Dawn Rider",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive identifies the 1935 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons documents the film as US public domain because it was published without a copyright notice. Cleared for US distribution; territorial rights outside the United States require separate review.",
+    "source": "https://archive.org/details/TheDawnRider",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Dawn_Rider_(1935)_01.png",
+    "license": "US Public Domain (copyright notice absent)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Dawn Rider · Directed by Robert N. Bradbury · Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "star-packer-1934",
+    "title": "The Star Packer",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review.",
+    "source": "https://archive.org/details/The_Star_Packer",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Star_Packer_(1934)_by_Robert_N._Bradbury.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Star Packer · Directed by Robert N. Bradbury · Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "randy-rides-alone-1934",
+    "title": "Randy Rides Alone",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review.",
+    "source": "https://archive.org/details/RandyRidesAlone",
+    "rights": "https://commons.wikimedia.org/wiki/File:Randy_Rides_Alone.jpg",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Randy Rides Alone · Directed by Harry L. Fraser · Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
