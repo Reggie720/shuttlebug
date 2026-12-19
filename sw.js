@@ -1,4 +1,4 @@
-const RELEASE = '20261219cafe';
+const RELEASE = '20261219caff';
 const CACHE = 'shuttlebug-' + RELEASE;
 const ENTRY = `/releases/${RELEASE}/index.html`;
 const SHELL = ['/', '/index.html', ENTRY, `/assets/${RELEASE}/styles.css`, `/assets/${RELEASE}/app-cheerioo-three-spots.js`, `/assets/${RELEASE}/catalog-open-shorts.js`, '/manifest.json', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/maskable-512.png', '/icons/apple-touch-icon.png', '/icons/icon.svg'];
