@@ -900,5 +900,35 @@
     "source": "https://archive.org/details/TheManFromUtah",
     "credit": "The Man from Utah \u00b7 Directed by Robert N. Bradbury \u00b7 Lone Star Productions",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "lady-gangster-1942",
+    "title": "Lady Gangster",
+    "description": "An actress becomes entangled with a criminal gang, takes the blame for a robbery, and hides the stolen money as leverage.",
+    "genre": "Gangster",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1942,
+    "duration": 3676,
+    "sources": [
+      {
+        "url": "https://archive.org/download/Lady.Gangster/Lady.Gangster_512kb.mp4",
+        "format": "mp4",
+        "label": "512kb MP4"
+      }
+    ],
+    "image": "https://archive.org/download/Lady.Gangster/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Faye_Emerson_and_Joan_Winfield_in_Lady_Gangster.jpg",
+    "source": "https://archive.org/details/Lady.Gangster",
+    "credit": "Lady Gangster \u00b7 Directed by Robert Florey \u00b7 Warner Bros. Pictures",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
