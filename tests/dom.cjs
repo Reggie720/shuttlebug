@@ -13,7 +13,7 @@ function route(page){run(`page=${JSON.stringify(page)};genre='All';render()`)}
 route('Movies');assert.equal(all('.browse-grid .tile').length,24);
 assert.equal(all('[data-category="feature"] .tile').length,8);assert.equal(all('[data-category="documentary"] .tile').length,4);assert.equal(all('[data-category="short"] .tile').length,12);
 assert.equal(all('[data-category="feature"] [data-title="spring"]').length,0);assert.equal(all('[data-category="short"] [data-title="spring"]').length,1);assert.equal(all('[data-category="documentary"] [data-title="dominion"]').length,1);
-assert.equal(new Set(all('.browse-grid .tile').map(t=>t.dataset.title)).size,19);
+assert.equal(new Set(all('.browse-grid .tile').map(t=>t.dataset.title)).size,24);
 route('TV');const nasaTile=$('[data-title="nasa-neowise"]');assert.match(nasaTile.textContent,/Series episode/);assert(!/Open film|Feature film|Short film/.test(nasaTile.textContent));route('Movies');
 click('[data-genre="Fantasy"]');assert.equal(all('.browse-grid .tile').length,2);
 $('#search').value='Caminandes';$('#search').dispatchEvent(new w.Event('input'));assert.equal(all('.tile').length,2);
