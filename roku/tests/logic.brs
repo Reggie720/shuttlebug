@@ -52,7 +52,7 @@ sub Main()
     require(episodeShelves[0].items[0].title = "Episode","new episode is visible on home")
     require(episodeShelves[1].title = "TV Shows","TV series browse remains available")
     require(HomeShelves([],{}, {}, []).Count() = 0,"no empty or fabricated shelves")
-    require(HomeShelves(shows,{}, {}, [])[0].items[0].folder,"TV series cards group episodes")
+    require(HomeShelves(shows,{}, {}, [])[1].items[0].folder,"TV series cards group episodes")
     require(Instr(1,TitleMetadata(films[0]),"2000") > 0,"verified year displayed")
     print "PASS BrightScript rights gate, revocation, search, favorites and unpaid ad pod logic"
 end sub
