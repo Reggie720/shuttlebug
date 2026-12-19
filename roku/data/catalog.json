@@ -990,5 +990,35 @@
     "source": "https://archive.org/details/RandyRidesAlone",
     "credit": "Randy Rides Alone \u00b7 Directed by Harry L. Fraser \u00b7 Lone Star Productions",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "gang-bullets-1938",
+    "title": "Gang Bullets",
+    "description": "A ruthless racketeer faces a determined district attorney and his assistant as they work to bring his criminal operation down.",
+    "genre": "Gangster",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1938,
+    "duration": 3780,
+    "sources": [
+      {
+        "url": "https://archive.org/download/gang_bullets/gang_bullets.mp4",
+        "format": "mp4",
+        "label": "H.264 MP4"
+      }
+    ],
+    "image": "https://archive.org/download/gang_bullets/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed; 1965\u201366 CCE volumes manually checked)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://publicreel.org/film/gang-bullets-1938",
+    "source": "https://archive.org/details/gang_bullets",
+    "credit": "Gang Bullets \u00b7 Directed by Lambert Hillyer \u00b7 Monogram Pictures",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
