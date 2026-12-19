@@ -1471,7 +1471,8 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain (no notice). Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain (no notice). Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "legacyClassicReview": true
   },
   {
     "id": "the-stranger-1946",
@@ -1503,7 +1504,8 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+    "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "legacyClassicReview": true
   },
   {
     "id": "west-of-the-divide-1934",
@@ -1535,7 +1537,8 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "legacyClassicReview": true
   },
   {
     "id": "man-from-utah-1934",
@@ -1567,7 +1570,8 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "legacyClassicReview": true
   },
   {
     "id": "lady-gangster-1942",
@@ -1599,6 +1603,7 @@ window.SHUTTLEBUG_CATALOG = [
     "added": "2026-12-19",
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive identifies the 1942 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons identifies the film as US public domain because its copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+    "rightsReviewNote": "Internet Archive identifies the 1942 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons identifies the film as US public domain because its copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "legacyClassicReview": true
   }
 ];
