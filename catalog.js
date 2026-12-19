@@ -1704,5 +1704,38 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsReviewDate": "2026-12-19",
     "legacyClassicReview": true,
     "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review."
+  },
+  {
+    "id": "gang-bullets-1938",
+    "title": "Gang Bullets",
+    "year": 1938,
+    "duration": 3780,
+    "description": "A ruthless racketeer faces a determined district attorney and his assistant as they work to bring his criminal operation down.",
+    "type": "Movies",
+    "genre": "Gangster",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/gang_bullets/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/gang_bullets/gang_bullets.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "Gang Bullets · Directed by Lambert Hillyer · Monogram Pictures",
+    "source": "https://archive.org/details/gang_bullets",
+    "rights": "https://publicreel.org/film/gang-bullets-1938",
+    "rightsRecord": "https://publicreel.org/film/gang-bullets-1938",
+    "license": "US Public Domain (copyright not renewed; 1965–66 CCE volumes manually checked)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "legacyClassicReview": true,
+    "rightsReviewNote": "Original 1938 registration LP8453 by Monogram Pictures Corp. was located. Manually searched the official Library of Congress Catalog of Copyright Entries motion-picture renewal volumes for 1965 Jan–June, 1965 July–December, 1966 Jan–June and 1966 July–December; no Gang Bullets renewal entry appears. Internet Archive identifies its 1938 source as Public Domain and offers a direct H.264 MP4. Cleared for US distribution; non-US territories and separately added materials require separate review."
   }
 ];
