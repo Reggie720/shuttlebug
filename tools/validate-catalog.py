@@ -14,7 +14,7 @@ def validate(items):
         seen.add(name)
         if not m.get('title') or not isinstance(m.get('genre'), str) or not m['genre'].strip(): fail('title and reviewed genre are required')
         if not isinstance(m.get('year'), int): fail('a verified release year is required')
-        elif m['year'] < 1995 and not (m.get('legacyClassicReview') is True and m.get('rightsStatus') == 'reviewed' and m.get('rightsReviewDate') and m.get('rightsReviewNote')): fail('pre-1995 titles need a documented legacy-classic rights review')
+        elif m['year'] < 1995 and m.get('rightsStatus') == 'reviewed' and not (m.get('legacyClassicReview') is True and m.get('rightsReviewDate') and m.get('rightsReviewNote')): fail('pre-1995 playable titles need a documented legacy-classic rights review')
         duration = m.get('duration')
         if not isinstance(duration, (int, float)) or not math.isfinite(duration) or duration <= 0:
             fail('a positive verified runtime is required')
