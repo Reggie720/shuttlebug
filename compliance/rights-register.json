@@ -93,15 +93,15 @@
   {
     "id": "coffeerun",
     "title": "Coffee Run",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification.",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact complete Wikimedia Commons film copy marked CC BY 4.0 and Blender Studio's official licensing page, which permits commercial redistribution with attribution. Original soundtrack and credits retained; no dialogue, edits, narration or dub. Web playback source is WebM; not included in the native Roku MP4 catalog.",
     "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
-    "rights": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
+    "rights": "https://studio.blender.org/projects/coffee-run/pages/licensing/",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "credit": "Blender Studio / Blender Foundation",
-    "changes": "Complete original short film with credits; no editorial changes."
+    "credit": "(CC) Blender Foundation | studio.blender.org",
+    "changes": "Complete original film with original soundtrack and credits; no editorial changes. Source copy is the full Wikimedia Commons WebM."
   },
   {
     "id": "wingit",
@@ -210,9 +210,9 @@
   {
     "id": "caminandes2",
     "title": "Caminandes: Gran Dillama",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification.",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact Blender publisher MP4 stream and original closing card. The closing card states CC BY 3.0; complete original film and credits retained. Original soundtrack preserved; no edits, narration or dub.",
     "source": "https://video.blender.org/videos/watch/fb70d459-48d2-4db5-adba-813c84f9200a",
     "rights": "https://video.blender.org/videos/watch/fb70d459-48d2-4db5-adba-813c84f9200a",
     "license": "CC BY 3.0",
@@ -223,9 +223,9 @@
   {
     "id": "caminandes3",
     "title": "Caminandes: Llamigos",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification.",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact Blender publisher MP4 stream and original closing card. The closing card states CC BY 4.0; complete original film and credits retained. Original soundtrack preserved; no edits, narration or dub.",
     "source": "https://video.blender.org/videos/watch/23f3ef79-15dc-44c5-aa45-cf92e78a4509",
     "rights": "https://video.blender.org/videos/watch/23f3ef79-15dc-44c5-aa45-cf92e78a4509",
     "license": "CC BY 4.0",
