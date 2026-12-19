@@ -1736,6 +1736,6 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
     "legacyClassicReview": true,
-    "rightsReviewNote": "Original 1938 registration LP8453 by Monogram Pictures Corp. was located. Manually searched the official Library of Congress Catalog of Copyright Entries motion-picture renewal volumes for 1965 Jan–June, 1965 July–December, 1966 Jan–June and 1966 July–December; no Gang Bullets renewal entry appears. Internet Archive identifies its 1938 source as Public Domain and offers a direct H.264 MP4. Cleared for US distribution; non-US territories and separately added materials require separate review."
+    "rightsReviewNote": "Original 1938 registration LP8453 by Monogram Pictures Corp. was located. Manually searched the official Library of Congress Catalog of Copyright Entries motion-picture renewal volumes for 1965 Jan–June, 1965 July–December, 1966 Jan–June and 1966 July–December; no Gang Bullets renewal entry appears. Internet Archive identifies its 1938 source as Public Domain and offers a direct H.264 MP4. Cleared for US distribution; non-US territories and separately added materials require separate review. The selected Archive download is explicitly labeled H.264."
   }
 ];
