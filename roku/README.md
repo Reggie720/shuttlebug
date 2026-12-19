@@ -48,3 +48,6 @@ See VALIDATION.md and DEVICE_TESTS.md for the test limits.
 ## December 19, 2026 catalog update
 
 The Roku catalog now includes the newly rights-cleared MP4 episodes **Caminandes: Gran Dillama** and **Caminandes: Llamigos**. **Coffee Run** is released in the web catalog using its licensed WebM source; it is intentionally excluded from Roku until an MP4/HLS-compatible source is verified. The release package remains a developer build and still needs device playback testing.
+
+
+The December 19, 2026 Roku catalog also includes the newly cleared English MP4 episodes **Pepper & Carrot: The Secret Ingredients**, **Stroke of Genius**, and **The Potion Contest**. The current native Roku catalog contains 22 rights-reviewed MP4/HLS titles. **Coffee Run** remains web-player only until a Roku-compatible source is verified.
