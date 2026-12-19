@@ -44,10 +44,24 @@ The installer must be on the same local network. This is a developer installatio
 
 See VALIDATION.md and DEVICE_TESTS.md for the test limits.
 
-
 ## December 19, 2026 catalog update
 
 The Roku catalog now includes the newly rights-cleared MP4 episodes **Caminandes: Gran Dillama** and **Caminandes: Llamigos**. **Coffee Run** is released in the web catalog using its licensed WebM source; it is intentionally excluded from Roku until an MP4/HLS-compatible source is verified. The release package remains a developer build and still needs device playback testing.
 
-
 The December 19, 2026 Roku catalog also includes the newly cleared English MP4 episodes **Pepper & Carrot: The Secret Ingredients**, **Stroke of Genius**, and **The Potion Contest**. The current native Roku catalog contains 22 rights-reviewed MP4/HLS titles. **Coffee Run** remains web-player only until a Roku-compatible source is verified.
+
+## Owner's permanent Shuttlebug requirements — exact wording
+
+The owner gave this instruction:
+
+> I don't want to be clicking on some, on a movie and going to another channel. We staying on Shuttlebug and Shuttlebug only. Make sure you keep that in your notes. Not trying to click on a movie and find another fucking station. If I wanted to do that, I would go back home and go to another station. Don't, don't put other stations inside of my station. No other channel does that, so don't do that.
+
+Implementation requirements derived from that instruction:
+- Shuttlebug is a self-contained streaming station. Do not place Tubi, other streaming services, other channels, or outbound watch links inside Shuttlebug.
+- Selecting a movie or show must keep the viewer inside Shuttlebug and use Shuttlebug's own native player.
+- Only list content that Shuttlebug has verified permission to stream and can play inside its own app. If direct in-app playback rights or a Roku-compatible stream are not verified, do not present the title as watchable on Roku.
+- Do not change this requirement unless the owner explicitly changes it.
+
+## Owner and brand spelling
+
+The owner is **A-HOGG Entertainment** — H-O-G-G, with two Gs. Do not write A-Haul or A-Hog. Shuttlebug is the platform; A-HOGG Entertainment is the owner.
