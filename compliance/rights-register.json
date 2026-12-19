@@ -482,5 +482,31 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "credit": "© Blender Foundation | Blender Studio",
     "changes": "Complete film as provided by Wikimedia Commons; no editorial changes. Thumbnail is a video frame."
+  },
+  {
+    "id": "lucky-texan-1934",
+    "title": "The Lucky Texan",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain (no notice). Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "source": "https://archive.org/details/TheLuckyTexan",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Lucky_Texan_(1934).webm",
+    "license": "US Public Domain (copyright notice absent)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Lucky Texan · Directed by Robert N. Bradbury · Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "the-stranger-1946",
+    "title": "The Stranger",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "source": "https://archive.org/details/TheStranger_0",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Stranger_(1946)_by_Orson_Welles.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Stranger · Directed by Orson Welles · International Pictures / RKO",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
