@@ -4,7 +4,7 @@ Owner requirement: Shuttlebug remains a self-contained service. Only add titles 
 
 ## Added to the Roku catalog on 2026-12-19
 
-Nine titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. Roku CI validation passed in run 50542659303 with 30 cleared titles; this new Sagebrush Trail addition is in the next build. Actual Roku TV playback is still awaiting owner testing. Actual Roku TV playback is still awaiting owner testing.
+Nine titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. Roku CI validation passed in run 50542758307 with 31 cleared titles in the generated developer package. Browser/catalog partner tests are also passing; actual Roku TV playback is still awaiting owner testing. Actual Roku TV playback is still awaiting owner testing.
 
 - **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
 - **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
@@ -38,3 +38,10 @@ The public-domain findings above are for US distribution. Review territory-speci
 ## Operating rule
 
 A title in this research queue is not a watchable catalog title. The Roku catalog is built only from exact catalog entries that match a `reviewed` rights-register record and have a direct HTTPS MP4/HLS stream. Device playback must still be tested after each package build.
+
+## Owner's Roku test after installation
+
+1. Confirm the new classic titles appear under Movies/Western, Gangster and Film Noir.
+2. Confirm the five December 19 episodes appear individually in Newly Added Episodes.
+3. Play a short film: it should start with no opening commercial, pause for two mid-roll breaks, play three local promos in each break, and resume the film afterward.
+4. Confirm every title plays inside Shuttlebug's player and no selection opens another channel or service.
