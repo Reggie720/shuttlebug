@@ -25,6 +25,8 @@ sub init()
     m.sourceIndex = 0
     m.resumeAt = 0
     m.midDone = false
+    m.adQueue = []
+    m.adQueueIndex = 0
     m.adPending = ""
     m.lastSaved = 0
     m.lastPosition = 0
@@ -341,16 +343,14 @@ sub beginSession()
     m.sourceIndex = 0
     m.midDone = false
     m.programBreak = 0
-    while m.programBreak < 3 and m.resumeAt >= m.current.duration * (m.programBreak + 1) / 4
+    ' Short films use two evenly spaced mid-roll breaks; resume skips breaks already passed.
+    while m.programBreak < 2 and m.resumeAt >= m.current.duration * (m.programBreak + 1) / 3
         m.programBreak++
     end while
     m.lastPosition = m.resumeAt
     m.lastSaved = m.resumeAt
-    if m.testAds
-        requestTestAd("preroll")
-    else
-        requestTestAd("house2")
-    end if
+    ' No pre-roll: start the selected film immediately.
+    startFilm()
 end sub
 
 sub startFilm()
@@ -384,8 +384,8 @@ sub onPosition()
         m.midDone = true
         m.resumeAt = m.lastPosition
         requestTestAd("midroll")
-    else if not m.testAds and m.video.state = "playing" and m.current.duration > 0 and m.programBreak < 3
-        if m.lastPosition >= m.current.duration * (m.programBreak + 1) / 4
+    else if not m.testAds and m.video.state = "playing" and m.current.duration > 0 and m.programBreak < 2
+        if m.lastPosition >= m.current.duration * (m.programBreak + 1) / 3
             m.programBreak++
             m.resumeAt = m.lastPosition
             if m.programBreak = 2
@@ -398,6 +398,13 @@ sub onPosition()
 end sub
 
 sub requestTestAd(sequence as string)
+    if sequence = "house1" or sequence = "house2"
+        m.adQueue = HouseAdQueue()
+        m.adQueueIndex = 0
+    else
+        m.adQueue = [sequence]
+        m.adQueueIndex = 0
+    end if
     m.adPending = sequence
     m.adWatchdog.control = "start"
     if m.video.state = "playing" or m.video.state = "paused" or m.video.state = "buffering"
@@ -442,6 +449,14 @@ sub finishLocalAd()
     m.adVideo.visible = false
     m.adView.visible = false
     m.adLabel.visible = false
+    m.adQueueIndex++
+    if m.adQueueIndex < m.adQueue.Count() and m.queuedLaunch = ""
+        m.adPending = m.adQueue[m.adQueueIndex]
+        showTestAd()
+        return
+    end if
+    m.adQueue = []
+    m.adQueueIndex = 0
     m.mode = "video"
     if m.queuedLaunch <> ""
         id = m.queuedLaunch
