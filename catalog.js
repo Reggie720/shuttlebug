@@ -1605,5 +1605,104 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsReviewDate": "2026-12-19",
     "rightsReviewNote": "US public-domain status is documented, but the Internet Archive item exposes only MPEG4/512kb MPEG4 options, not a verified H.264 MP4. Hold out of the Roku watchable catalog until a Roku-compatible H.264/HEVC stream is verified.",
     "legacyClassicReview": true
+  },
+  {
+    "id": "dawn-rider-1935",
+    "title": "The Dawn Rider",
+    "year": 1935,
+    "duration": 3180,
+    "description": "John Mason returns home just as his father is killed in a bank robbery, then sets out to uncover the killer.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/TheDawnRider/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/TheDawnRider/TheDawnRider.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "The Dawn Rider · Directed by Robert N. Bradbury · Lone Star Productions",
+    "source": "https://archive.org/details/TheDawnRider",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Dawn_Rider_(1935)_01.png",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:The_Dawn_Rider_(1935)_01.png",
+    "license": "US Public Domain (copyright notice absent)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "legacyClassicReview": true,
+    "rightsReviewNote": "Internet Archive identifies the 1935 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons documents the film as US public domain because it was published without a copyright notice. Cleared for US distribution; territorial rights outside the United States require separate review."
+  },
+  {
+    "id": "star-packer-1934",
+    "title": "The Star Packer",
+    "year": 1934,
+    "duration": 3180,
+    "description": "U.S. Marshal John Travers takes over as sheriff of a town terrorized by a mysterious outlaw gang known as the Shadow.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/The_Star_Packer/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/The_Star_Packer/The_Star_Packer.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "The Star Packer · Directed by Robert N. Bradbury · Lone Star Productions",
+    "source": "https://archive.org/details/The_Star_Packer",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Star_Packer_(1934)_by_Robert_N._Bradbury.webm",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:The_Star_Packer_(1934)_by_Robert_N._Bradbury.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "legacyClassicReview": true,
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review."
+  },
+  {
+    "id": "randy-rides-alone-1934",
+    "title": "Randy Rides Alone",
+    "year": 1934,
+    "duration": 3180,
+    "description": "A cowboy wrongly jailed for murder escapes and stumbles into the hideout of the real killers.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/RandyRidesAlone/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/RandyRidesAlone/RandyRideAlone.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "Randy Rides Alone · Directed by Harry L. Fraser · Lone Star Productions",
+    "source": "https://archive.org/details/RandyRidesAlone",
+    "rights": "https://commons.wikimedia.org/wiki/File:Randy_Rides_Alone.jpg",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:Randy_Rides_Alone.jpg",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "legacyClassicReview": true,
+    "rightsReviewNote": "Internet Archive identifies the 1934 feature as Public Domain and exposes a direct H.264 MP4 download. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review."
   }
 ];
