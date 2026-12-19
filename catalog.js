@@ -1504,5 +1504,69 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
     "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+  },
+  {
+    "id": "west-of-the-divide-1934",
+    "title": "West of the Divide",
+    "year": 1934,
+    "duration": 3209.4,
+    "description": "A cowboy takes on a false identity and joins a gang while uncovering the truth behind his father's death.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/west_of_the_divide/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "512kb MP4",
+        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide_512kb.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "West of the Divide · Directed by Robert N. Bradbury · Monogram Pictures",
+    "source": "https://archive.org/details/west_of_the_divide",
+    "rights": "https://commons.wikimedia.org/wiki/File:West_of_the_Divide_(1934)_John_Wayne_Western.webm",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:West_of_the_Divide_(1934)_John_Wayne_Western.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+  },
+  {
+    "id": "man-from-utah-1934",
+    "title": "The Man from Utah",
+    "year": 1934,
+    "duration": 3120,
+    "description": "A marshal sends John Weston undercover at a rodeo to investigate a string of suspicious rider deaths.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/TheManFromUtah/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "512kb MP4",
+        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah_512kb.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "The Man from Utah · Directed by Robert N. Bradbury · Lone Star Productions",
+    "source": "https://archive.org/details/TheManFromUtah",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Man_From_Utah_(1934).webm",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:The_Man_From_Utah_(1934).webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
   }
 ];
