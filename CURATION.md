@@ -74,3 +74,14 @@ The owner requested additional short films after checking the existing catalog f
 - **Coffee Run** (2020, 3:05): exact full Wikimedia Commons film copy and Blender Studio's official licensing page reviewed; CC BY 4.0 permits commercial redistribution with attribution. No dialogue; original music and credits retained. The browser player can use its WebM source; native Roku packaging currently excludes it because the Roku build only packages MP4/HLS sources.
 
 These titles are not duplicates: they were present in the source catalog but had been rights-held and unavailable. The new release collection is dated 2026-12-19. Do not promote other held records without their own exact-source, soundtrack and license review.
+
+
+## Additional family short episodes — December 19, 2026
+
+Three previously held English-language Pepper & Carrot motion-comic episodes were cleared after checking the exact Archive.org MP4 entries against Morevna Project's publisher pages and release descriptions:
+
+- **The Secret Ingredients** (Episode 3, 3:25): Morevna's publisher description confirms CC BY-SA 4.0. Original English voice track, music and credits retained.
+- **Stroke of Genius** (Episode 4, 3:35): Morevna's publisher release description confirms CC BY-SA 4.0. Original English voice track, music and credits retained.
+- **The Potion Contest** (Episode 6, 7:35): Morevna's publisher page confirms CC BY-SA 4.0; the publisher's separate music-permission clarification and soundtrack/cast credits were also reviewed. Original English voices, music and credits retained.
+
+These are existing series entries previously held from playback, not duplicate listings. They are family-fantasy shorts and use the English source MP4s. Attribution and ShareAlike terms remain displayed in the catalog. The new release collection is dated 2026-12-19.
