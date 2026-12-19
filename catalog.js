@@ -1568,5 +1568,37 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-12-19",
     "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+  },
+  {
+    "id": "lady-gangster-1942",
+    "title": "Lady Gangster",
+    "year": 1942,
+    "duration": 3676,
+    "description": "An actress becomes entangled with a criminal gang, takes the blame for a robbery, and hides the stolen money as leverage.",
+    "type": "Movies",
+    "genre": "Gangster",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/Lady.Gangster/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "512kb MP4",
+        "url": "https://archive.org/download/Lady.Gangster/Lady.Gangster_512kb.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "Lady Gangster · Directed by Robert Florey · Warner Bros. Pictures",
+    "source": "https://archive.org/details/Lady.Gangster",
+    "rights": "https://commons.wikimedia.org/wiki/File:Faye_Emerson_and_Joan_Winfield_in_Lady_Gangster.jpg",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:Faye_Emerson_and_Joan_Winfield_in_Lady_Gangster.jpg",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive identifies the 1942 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons identifies the film as US public domain because its copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
   }
 ];
