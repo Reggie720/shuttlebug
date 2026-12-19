@@ -43,3 +43,8 @@ The installer must be on the same local network. This is a developer installatio
 `images/` contains the branded app tile, splash and ladybug; `store/` contains FHD/HD/SD poster exports and a 1920×1080 brand image. These are original Shuttlebug artwork prepared for submission, not certification approval. Actual app screenshots must be captured from the installed Roku build; a brand image is not a screenshot. Store listing requirements, signing, device validation and Roku approval remain separate steps.
 
 See VALIDATION.md and DEVICE_TESTS.md for the test limits.
+
+
+## December 19, 2026 catalog update
+
+The Roku catalog now includes the newly rights-cleared MP4 episodes **Caminandes: Gran Dillama** and **Caminandes: Llamigos**. **Coffee Run** is released in the web catalog using its licensed WebM source; it is intentionally excluded from Roku until an MP4/HLS-compatible source is verified. The release package remains a developer build and still needs device playback testing.
