@@ -796,9 +796,9 @@
     "duration": 3274.899,
     "sources": [
       {
-        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan_512kb.mp4",
+        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan.mp4",
         "format": "mp4",
-        "label": "512kb MP4"
+        "label": "H.264 MP4"
       }
     ],
     "image": "https://archive.org/download/TheLuckyTexan/__ia_thumb.jpg",
@@ -826,9 +826,9 @@
     "duration": 5700,
     "sources": [
       {
-        "url": "https://archive.org/download/TheStranger_0/The_Stranger_512kb.mp4",
+        "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
         "format": "mp4",
-        "label": "512kb MP4"
+        "label": "H.264 MP4"
       }
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Stranger_%281946_film_poster%29.jpg/960px-The_Stranger_%281946_film_poster%29.jpg",
@@ -856,9 +856,9 @@
     "duration": 3209.4,
     "sources": [
       {
-        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide_512kb.mp4",
+        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide.mp4",
         "format": "mp4",
-        "label": "512kb MP4"
+        "label": "H.264 MP4"
       }
     ],
     "image": "https://archive.org/download/west_of_the_divide/__ia_thumb.jpg",
@@ -886,9 +886,9 @@
     "duration": 3120,
     "sources": [
       {
-        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah_512kb.mp4",
+        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah.mp4",
         "format": "mp4",
-        "label": "512kb MP4"
+        "label": "H.264 MP4"
       }
     ],
     "image": "https://archive.org/download/TheManFromUtah/__ia_thumb.jpg",
@@ -899,36 +899,6 @@
     "rights": "https://commons.wikimedia.org/wiki/File:The_Man_From_Utah_(1934).webm",
     "source": "https://archive.org/details/TheManFromUtah",
     "credit": "The Man from Utah \u00b7 Directed by Robert N. Bradbury \u00b7 Lone Star Productions",
-    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
-  },
-  {
-    "id": "lady-gangster-1942",
-    "title": "Lady Gangster",
-    "description": "An actress becomes entangled with a criminal gang, takes the blame for a robbery, and hides the stolen money as leverage.",
-    "genre": "Gangster",
-    "kind": "Movies",
-    "added": "2026-12-19",
-    "contentRating": "",
-    "series": "",
-    "season": null,
-    "episode": null,
-    "year": 1942,
-    "duration": 3676,
-    "sources": [
-      {
-        "url": "https://archive.org/download/Lady.Gangster/Lady.Gangster_512kb.mp4",
-        "format": "mp4",
-        "label": "512kb MP4"
-      }
-    ],
-    "image": "https://archive.org/download/Lady.Gangster/__ia_thumb.jpg",
-    "subtitleTracks": [],
-    "captionCredit": "",
-    "license": "US Public Domain (copyright not renewed)",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "rights": "https://commons.wikimedia.org/wiki/File:Faye_Emerson_and_Joan_Winfield_in_Lady_Gangster.jpg",
-    "source": "https://archive.org/details/Lady.Gangster",
-    "credit": "Lady Gangster \u00b7 Directed by Robert Florey \u00b7 Warner Bros. Pictures",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
