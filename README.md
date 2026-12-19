@@ -49,4 +49,31 @@ Native Roku, Fire TV, Android TV and Apple TV store packages, full-length licens
 
 ## First content and production expansion — 2026-11-16
 
-The now-withdrawn `the-move-scene-1-preview.mp4` was a 44-second 2D animated preview with synthetic scratch dialogue, a newly synthesized instrumental/ambient cue, mouth/eye/gesture animation, captions a
+The now-withdrawn `the-move-scene-1-preview.mp4` was a 44-second 2D animated preview with synthetic scratch dialogue, a newly synthesized instrumental/ambient cue, mouth/eye/gesture animation, captions and scene cuts. It is **new provisional dialogue**, based on the recovered New York-to-Memphis synopsis and Marcus/Denise character names. The previously described 15-scene screenplay was not present in the saved app files. The preview does not replace that screenplay or represent the completed 35-minute episode. Source and notes: `tools/build-opening-scene.py` and `production/the-move-scene-1.md`. No paid APIs, external music or celebrity voice models are used. The free voices are deliberately temporary.
+
+The first library expansion adds the 93-minute feature Valkaama and Pepper & Carrot episodes 3, 4 and 6. Permission is grounded in the creators’ own publications, with Internet Archive copies providing streaming delivery. The original CC BY-SA 3.0 permission for Valkaama is retained even though one mirror labels the item 4.0. Pepper & Carrot uses CC BY-SA 4.0. Full closing credits remain in each film; thumbnails are cropped film frames. All supplied subtitle files retain their original contents except timestamp conversion to WebVTT. Valkaama has mature themes and Swedish dialogue with English subtitles enabled by default.
+
+Internet Archive streams are requested without a CORS attribute because its range responses do not supply Access-Control-Allow-Origin. Their same-origin subtitle files remain available. No movie downloads are cached by the service worker. Use `tools/expand-library.py` for this reviewed batch; do not automatically publish search results. Sources and permission links are visible in each title’s credits. Archive-hosted media can be temporarily unavailable.
+
+Direct title links use `?watch=TITLE_ID`. Opening does not autoplay or bypass the viewer’s Play action. The former `block-scene-1` preview was canceled and is no longer available.
+
+## Original preview canceled — 2026-11-16
+
+The owner rejected the robotic voice quality and canceled this version. Remove the preview and original listing from the public catalog, withdraw its media files, and retire its generator. Do not recreate it, resume production or use these synthetic voices again unless the owner explicitly requests a new direction. Existing movie and TV library entries remain available. Story notes are retained only as an archive, not as an active production.
+
+## Natural-audio library expansion and homepage curation — 2026-11-16
+
+See `CURATION.md` for the owner's standing audio and content requirements. No generated voices, artificial narration, or dubs have been added. The canceled original remains absent.
+
+The second batch adds Spring (no dialogue), Cosmos Laundromat (original recorded actors), and the eight complete episodes of BBS: The Documentary (original interviews). `tools/add-curated-batch-two.py` imports only these reviewed IDs and file names after codec/range checks. Exact film closing credits, creator licensing statements and audio provenance are recorded with the titles. New documentary streams are archival 480p; no HD restoration is claimed.
+
+`config.js` now sets the featured film, Start Here selection and series order. The red-and-black layout is retained. New on Shuttlebug and Longer Episodes give visitors a clear place to start. Favorites and viewing progress keep their existing IDs and storage keys. No paid services or ad accounts are activated.
+
+## Release cache consistency
+
+Run `python3 tools/prepare-release.py` after changing the catalog, app, configuration or styles and before committing a release. It assigns one content-derived version to the linked assets and service-worker cache. The worker refreshes shell requests through HTTP revalidation and activates only after its full new shell is cached. It never caches publisher config, media or ads. This prevents an older cached catalog from being mixed with a newly published homepage.
+
+### Reviewed live-action additions
+Three short SideWays documentary episodes (1, 2, 4) use original filmed interviews and the creator's CC BY-SA 3.0 permission. Episode 1 is English; 2 and 4 have the publisher's English subtitles enabled by default. No new animation or feature film was added in this batch. See CURATION.md for held candidates and permission evidence.
+
+Release preparation now writes content-fingerprinted paths under assets/ and a matching review entry under releases/. This avoids stale catalog responses from CDNs that ignore query strings. Keep previous fingerprinted releases available for cached pages. Source files remain at the root for development; run tools/prepare-release.py after app, catalog, config or style edits.
