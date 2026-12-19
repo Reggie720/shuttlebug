@@ -63,3 +63,14 @@ Specific follow-ups were sent to existing Multicom and Vision Films threads. Tit
 The owner now explicitly welcomes older films and TV with recognizable actors, superseding the 1995 cutoff for new classic acquisitions. Continue to exclude new science-fiction titles and random filler. Verify exact film/episode, soundtrack, source/version and territory before adding to Shuttlebug playback. Do not bulk mark an entire TV series public domain from one episode's status.
 
 /classics.html is a separate external watch guide linking official free Tubi listings. It does not add films to the internal catalog or constitute redistribution. No new theatrical film or TV episode was imported this turn.
+
+
+## Additional short-film release — December 19, 2026
+
+The owner requested additional short films after checking the existing catalog first. Do not duplicate titles already listed. Three previously held records were reviewed and released:
+
+- **Caminandes: Gran Dillama** (2013, 2:26): exact Blender publisher MP4 stream reviewed; the official closing card states CC BY 3.0. Original soundtrack and credits retained. Family comedy; no dialogue.
+- **Caminandes: Llamigos** (2016, 2:30): exact Blender publisher MP4 stream reviewed; the official closing card states CC BY 4.0. Original soundtrack and credits retained. Family comedy; no dialogue.
+- **Coffee Run** (2020, 3:05): exact full Wikimedia Commons film copy and Blender Studio's official licensing page reviewed; CC BY 4.0 permits commercial redistribution with attribution. No dialogue; original music and credits retained. The browser player can use its WebM source; native Roku packaging currently excludes it because the Roku build only packages MP4/HLS sources.
+
+These titles are not duplicates: they were present in the source catalog but had been rights-held and unavailable. The new release collection is dated 2026-12-19. Do not promote other held records without their own exact-source, soundtrack and license review.
