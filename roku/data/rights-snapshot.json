@@ -78,6 +78,48 @@
     "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts."
   },
   {
+    "id": "pepper3",
+    "title": "Pepper & Carrot: The Secret Ingredients",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page and publisher release description confirming CC BY-SA 4.0, plus the exact English MP4 archive copy and runtime. Original English voice track, music and credits retained; no edits or dub.",
+    "source": "https://archive.org/details/pepper-carrot-episode-3-the-secret-ingredients-english",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-3/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "pepper4",
+    "title": "Pepper & Carrot: Stroke of Genius",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page and publisher release description confirming CC BY-SA 4.0, plus the exact English MP4 archive copy and runtime. Original English voice track, music and credits retained; no edits or dub.",
+    "source": "https://archive.org/details/pepper-carrot-episode-4-stroke-of-genius-1080p",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-4/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "pepper6",
+    "title": "Pepper & Carrot: The Potion Contest",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page confirming CC BY-SA 4.0, its published music-permission clarification, soundtrack and English cast credits, plus the exact English MP4 archive copy and runtime. Original voices, soundtrack and credits retained; no edits or dub.",
+    "source": "https://archive.org/details/pepper-and-carrot-ep6-v1",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
+    "checked": "2026-12-19"
+  },
+  {
     "id": "spring",
     "title": "Spring",
     "rightsStatus": "reviewed",
