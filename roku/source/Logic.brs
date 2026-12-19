@@ -43,6 +43,11 @@ function ToggleFavorite(favorites as object, id as string) as object
     return favorites
 end function
 
+function HouseAdQueue() as object
+    ' Three local house-commercial plays per break; two approved spots, with the Shuttlebug promo rotated into slot three.
+    return ["house1", "house2", "house1"]
+end function
+
 function TestAdPod(sequence as string) as object
     return {
         viewed: false
