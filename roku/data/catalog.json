@@ -36,7 +36,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "rights": "https://peach.blender.org/about/",
     "source": "https://video.blender.org/videos/watch/bf1f3fb5-b119-4f9f-9930-8e20e892b898",
-    "credit": "© 2008 Blender Foundation / www.bigbuckbunny.org",
+    "credit": "\u00a9 2008 Blender Foundation / www.bigbuckbunny.org",
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode."
   },
   {
@@ -76,7 +76,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
     "rights": "https://orange.blender.org/press/",
     "source": "https://video.blender.org/videos/watch/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5",
-    "credit": "© 2006 Blender Foundation / Netherlands Media Art Institute | www.elephantsdream.org",
+    "credit": "\u00a9 2006 Blender Foundation / Netherlands Media Art Institute | www.elephantsdream.org",
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode."
   },
   {
@@ -116,7 +116,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "rights": "https://durian.blender.org/sharing/",
     "source": "https://video.blender.org/videos/watch/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40",
-    "credit": "© 2010 Blender Foundation / www.sintel.org",
+    "credit": "\u00a9 2010 Blender Foundation / www.sintel.org",
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode."
   },
   {
@@ -156,7 +156,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "rights": "https://video.blender.org/videos/watch/fb70d459-48d2-4db5-adba-813c84f9200a",
     "source": "https://video.blender.org/videos/watch/fb70d459-48d2-4db5-adba-813c84f9200a",
-    "credit": "© Blender Foundation | www.caminandes.com",
+    "credit": "\u00a9 Blender Foundation | www.caminandes.com",
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode."
   },
   {
@@ -196,7 +196,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "rights": "https://video.blender.org/videos/watch/23f3ef79-15dc-44c5-aa45-cf92e78a4509",
     "source": "https://video.blender.org/videos/watch/23f3ef79-15dc-44c5-aa45-cf92e78a4509",
-    "credit": "© Blender Foundation | www.caminandes.com",
+    "credit": "\u00a9 Blender Foundation | www.caminandes.com",
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode."
   },
   {
@@ -232,7 +232,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "rights": "https://www.valkaama.com/index.php?page=movie",
     "source": "https://archive.org/details/valkaama",
-    "credit": "Valkaama · Directed by Tim Baumann · Valkaama Open Source Movie Project",
+    "credit": "Valkaama \u00b7 Directed by Tim Baumann \u00b7 Valkaama Open Source Movie Project",
     "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts."
   },
   {
@@ -272,7 +272,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "rights": "https://studio.blender.org/projects/spring/pages/about/",
     "source": "https://video.blender.org/videos/watch/3d95fb3d-c866-42c8-9db1-fe82f48ccb95",
-    "credit": "© Blender Foundation | cloud.blender.org/spring",
+    "credit": "\u00a9 Blender Foundation | cloud.blender.org/spring",
     "changes": "Complete original film and recorded soundtrack with closing credits. Streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
@@ -317,7 +317,7 @@
   },
   {
     "id": "bbs1",
-    "title": "BBS: The Documentary — Baud",
+    "title": "BBS: The Documentary \u2014 Baud",
     "description": "Meet the pioneers who connected computers over telephone lines and started the earliest online communities.",
     "genre": "Documentary",
     "kind": "TV",
@@ -347,12 +347,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs2",
-    "title": "BBS: The Documentary — Sysops and Users",
+    "title": "BBS: The Documentary \u2014 Sysops and Users",
     "description": "Operators and callers share their memories of building friendships, handling problems, and running a bulletin board.",
     "genre": "Documentary",
     "kind": "TV",
@@ -382,12 +382,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs3",
-    "title": "BBS: The Documentary — Make It Pay",
+    "title": "BBS: The Documentary \u2014 Make It Pay",
     "description": "The rise of commercial bulletin boards, told by the people who tried to turn online communities into businesses.",
     "genre": "Documentary",
     "kind": "TV",
@@ -417,12 +417,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs4",
-    "title": "BBS: The Documentary — Fidonet",
+    "title": "BBS: The Documentary \u2014 Fidonet",
     "description": "A look at the volunteer network that carried messages between bulletin boards around the world.",
     "genre": "Documentary",
     "kind": "TV",
@@ -452,12 +452,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs5",
-    "title": "BBS: The Documentary — Artscene",
+    "title": "BBS: The Documentary \u2014 Artscene",
     "description": "Meet the artists who used text characters and color to create a distinctive online art movement.",
     "genre": "Documentary",
     "kind": "TV",
@@ -487,12 +487,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs6",
-    "title": "BBS: The Documentary — HPAC",
+    "title": "BBS: The Documentary \u2014 HPAC",
     "description": "People from the hacking, phreaking, anarchist and cracking communities recall the dial-up underground.",
     "genre": "Documentary",
     "kind": "TV",
@@ -522,12 +522,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs7",
-    "title": "BBS: The Documentary — No Carrier",
+    "title": "BBS: The Documentary \u2014 No Carrier",
     "description": "Participants reflect on the changing role of dial-up communities as the Internet grew.",
     "genre": "Documentary",
     "kind": "TV",
@@ -557,12 +557,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "bbs8",
-    "title": "BBS: The Documentary — Compression",
+    "title": "BBS: The Documentary \u2014 Compression",
     "description": "The people behind early file-compression tools revisit a dispute that changed the software industry.",
     "genre": "Documentary",
     "kind": "TV",
@@ -592,12 +592,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "rights": "https://ascii.textfiles.com/archives/865",
     "source": "https://archive.org/details/ddff-bbs-the-documentary",
-    "credit": "BBS: The Documentary · Jason Scott / TEXTFILES.COM · Original interview participants credited in the film",
+    "credit": "BBS: The Documentary \u00b7 Jason Scott / TEXTFILES.COM \u00b7 Original interview participants credited in the film",
     "changes": "Complete documentary episode with original interviews, soundtrack and credits. Internet Archive streaming encode; thumbnail is a cropped film frame. No new narration or dub."
   },
   {
     "id": "sideways1",
-    "title": "SideWays — Strictly Moneyless",
+    "title": "SideWays \u2014 Strictly Moneyless",
     "description": "Meet Elf Pavlik, a traveler who has chosen to live without money and help the communities he visits.",
     "genre": "Documentary",
     "kind": "TV",
@@ -622,12 +622,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "rights": "https://side-ways.net/en/webseries/",
     "source": "https://side-ways.net/en/episode1",
-    "credit": "Sideways, Roving WebSeries — Hélène Bressoles & Benoît Cassegrain",
+    "credit": "Sideways, Roving WebSeries \u2014 H\u00e9l\u00e8ne Bressoles & Beno\u00eet Cassegrain",
     "changes": "Complete publisher streaming encode with original interviews, soundtrack and credits. No synthetic narration or dub. Thumbnail is a resized film frame. Publisher English subtitle file copied unchanged where available."
   },
   {
     "id": "sideways2",
-    "title": "SideWays — Buy Housing Together",
+    "title": "SideWays \u2014 Buy Housing Together",
     "description": "In Nantes, a group pools small monthly contributions to buy homes for people experiencing homelessness.",
     "genre": "Documentary",
     "kind": "TV",
@@ -652,12 +652,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "rights": "https://side-ways.net/en/webseries/",
     "source": "https://side-ways.net/en/episode2",
-    "credit": "Sideways, Roving WebSeries — Hélène Bressoles & Benoît Cassegrain",
+    "credit": "Sideways, Roving WebSeries \u2014 H\u00e9l\u00e8ne Bressoles & Beno\u00eet Cassegrain",
     "changes": "Complete publisher streaming encode with original interviews, soundtrack, English subtitles and credits. No synthetic narration or dub. Thumbnail is a resized film frame."
   },
   {
     "id": "sideways4",
-    "title": "SideWays — Let Us Build Together",
+    "title": "SideWays \u2014 Let Us Build Together",
     "description": "Neighbors in Belgium build a wind turbine together and share what they learn along the way.",
     "genre": "Documentary",
     "kind": "TV",
@@ -688,7 +688,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "rights": "https://side-ways.net/en/webseries/",
     "source": "https://side-ways.net/en/episode4",
-    "credit": "Sideways, Roving WebSeries — Hélène Bressoles & Benoît Cassegrain",
+    "credit": "Sideways, Roving WebSeries \u2014 H\u00e9l\u00e8ne Bressoles & Beno\u00eet Cassegrain",
     "changes": "Complete publisher streaming encode with original interviews, soundtrack and credits. No synthetic narration or dub. Thumbnail is a resized film frame. Publisher English subtitle file copied unchanged where available."
   }
 ]
