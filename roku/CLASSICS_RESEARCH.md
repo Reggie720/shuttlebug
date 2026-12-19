@@ -4,13 +4,13 @@ Owner requirement: Shuttlebug remains a self-contained service. Only add titles 
 
 ## Added to the Roku catalog on 2026-12-19
 
-These five titles have been added to the master catalog and rights register with US public-domain review records and direct Internet Archive MP4 sources. The Roku build and device playback are still pending validation.
+Four titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. The Roku build and device playback are still pending validation.
 
-- **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a 512kb MPEG-4 download.
-- **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a 512kb MPEG-4 download.
-- **The Man from Utah (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a 512kb MPEG-4 download.
-- **The Stranger (1946)** — black-and-white film noir; Internet Archive item and Commons rights record identify US public-domain status.
-- **Lady Gangster (1942)** — black-and-white gangster/crime film; Internet Archive item and Commons rights record identify US public-domain status.
+- **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
+- **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
+- **The Man from Utah (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
+- **The Stranger (1946)** — black-and-white film noir; Internet Archive item and Commons rights record identify US public-domain status; direct H.264 MP4 available.
+- **Lady Gangster (1942)** — US public-domain gangster film found, but held out of the watchable Roku catalog because the Archive copy only exposes MPEG4/512kb MPEG4 options, not a verified H.264 stream.
 
 The public-domain findings above are for US distribution. Review territory-specific rights before making the channel available outside the United States.
 
