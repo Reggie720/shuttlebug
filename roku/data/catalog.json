@@ -236,6 +236,96 @@
     "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts."
   },
   {
+    "id": "pepper3",
+    "title": "Pepper & Carrot: The Secret Ingredients",
+    "description": "Pepper visits the market, learns about the Potion Contest, and searches for ingredients with a little help from Carrot.",
+    "genre": "Fantasy",
+    "kind": "TV",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "Pepper & Carrot",
+    "season": null,
+    "episode": 3,
+    "year": 2022,
+    "duration": 205.056,
+    "sources": [
+      {
+        "url": "https://archive.org/download/pepper-carrot-episode-3-the-secret-ingredients-english/79780d2c-419b-42a3-adb5-85ae2aea4d1e-1080.mp4",
+        "format": "mp4",
+        "label": "1080p"
+      }
+    ],
+    "image": "https://shuttlebug.onrender.com/media/library/pepper3.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-3/",
+    "source": "https://archive.org/details/pepper-carrot-episode-3-the-secret-ingredients-english",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub."
+  },
+  {
+    "id": "pepper4",
+    "title": "Pepper & Carrot: Stroke of Genius",
+    "description": "Pepper tests a bright idea in this animated adventure based on David Revoy\u2019s webcomic.",
+    "genre": "Fantasy",
+    "kind": "TV",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "Pepper & Carrot",
+    "season": null,
+    "episode": 4,
+    "year": 2022,
+    "duration": 215.042,
+    "sources": [
+      {
+        "url": "https://archive.org/download/pepper-carrot-episode-4-stroke-of-genius-1080p/Pepper%20%26%20Carrot%20Episode%204%3A%20Stroke%20of%20Genius%201080p.mp4",
+        "format": "mp4",
+        "label": "1080p"
+      }
+    ],
+    "image": "https://shuttlebug.onrender.com/media/library/pepper4.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-4/",
+    "source": "https://archive.org/details/pepper-carrot-episode-4-stroke-of-genius-1080p",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub."
+  },
+  {
+    "id": "pepper6",
+    "title": "Pepper & Carrot: The Potion Contest",
+    "description": "Pepper and her fellow witches compete in the Potion Contest, where surprising creations take center stage.",
+    "genre": "Fantasy",
+    "kind": "TV",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "Pepper & Carrot",
+    "season": null,
+    "episode": 6,
+    "year": 2017,
+    "duration": 454.938,
+    "sources": [
+      {
+        "url": "https://archive.org/download/pepper-and-carrot-ep6-v1/pepper-and-carrot-ep6-en-v1.mp4",
+        "format": "mp4",
+        "label": "1080p"
+      }
+    ],
+    "image": "https://shuttlebug.onrender.com/media/library/pepper6.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+    "source": "https://archive.org/details/pepper-and-carrot-ep6-v1",
+    "credit": "Pepper & Carrot \u00b7 Morevna Project \u00b7 Based on the webcomic by David Revoy",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub."
+  },
+  {
     "id": "spring",
     "title": "Spring",
     "description": "A shepherd girl and her dog awaken ancient spirits and bring a frozen valley back to life.",
