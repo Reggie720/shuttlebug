@@ -307,7 +307,7 @@ window.SHUTTLEBUG_CATALOG = [
     "type": "Movies",
     "series": null,
     "episode": null,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/960px-Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/960px-Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg",
     "sources": [
       {
         "label": "Original WebM",
