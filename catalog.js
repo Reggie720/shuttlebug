@@ -1455,8 +1455,8 @@ window.SHUTTLEBUG_CATALOG = [
     "image": "https://archive.org/download/TheLuckyTexan/__ia_thumb.jpg",
     "sources": [
       {
-        "label": "512kb MP4",
-        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan_512kb.mp4"
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan.mp4"
       }
     ],
     "cors": false,
@@ -1488,8 +1488,8 @@ window.SHUTTLEBUG_CATALOG = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Stranger_%281946_film_poster%29.jpg/960px-The_Stranger_%281946_film_poster%29.jpg",
     "sources": [
       {
-        "label": "512kb MP4",
-        "url": "https://archive.org/download/TheStranger_0/The_Stranger_512kb.mp4"
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4"
       }
     ],
     "cors": false,
@@ -1521,8 +1521,8 @@ window.SHUTTLEBUG_CATALOG = [
     "image": "https://archive.org/download/west_of_the_divide/__ia_thumb.jpg",
     "sources": [
       {
-        "label": "512kb MP4",
-        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide_512kb.mp4"
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide.mp4"
       }
     ],
     "cors": false,
@@ -1554,8 +1554,8 @@ window.SHUTTLEBUG_CATALOG = [
     "image": "https://archive.org/download/TheManFromUtah/__ia_thumb.jpg",
     "sources": [
       {
-        "label": "512kb MP4",
-        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah_512kb.mp4"
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah.mp4"
       }
     ],
     "cors": false,
@@ -1601,9 +1601,9 @@ window.SHUTTLEBUG_CATALOG = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
     "added": "2026-12-19",
-    "rightsStatus": "reviewed",
+    "rightsStatus": "hold",
     "rightsReviewDate": "2026-12-19",
-    "rightsReviewNote": "Internet Archive identifies the 1942 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons identifies the film as US public domain because its copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "rightsReviewNote": "US public-domain status is documented, but the Internet Archive item exposes only MPEG4/512kb MPEG4 options, not a verified H.264 MP4. Hold out of the Roku watchable catalog until a Roku-compatible H.264/HEVC stream is verified.",
     "legacyClassicReview": true
   }
 ];
