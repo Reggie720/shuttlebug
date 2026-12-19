@@ -5,7 +5,7 @@ Free red-and-black streaming web app at https://shuttlebug.onrender.com, maintai
 ## Included
 
 - Home, Movies, TV short series, Originals, My List, Settings; search and genre filters.
-- 22 reviewed playable titles across movies and TV, including Big Buck Bunny, Elephants Dream, Sintel, Glass Half, HERO, Spring, Cosmos Laundromat, Coffee Run, Valkaama, two Caminandes episodes, eight BBS documentary episodes and three SideWays episodes. Coffee Run is currently web-player only because its reviewed source is WebM; the native Roku catalog uses MP4/HLS sources.
+- 25 reviewed playable titles across movies and TV, including Big Buck Bunny, Elephants Dream, Sintel, Glass Half, HERO, Spring, Cosmos Laundromat, Coffee Run, Valkaama, three Caminandes episodes, three Pepper & Carrot motion-comic episodes, eight BBS documentary episodes and three SideWays episodes. Coffee Run is currently web-player only because its reviewed source is WebM; the native Roku catalog uses MP4/HLS sources.
 - Official Blender-hosted H.264/AAC MP4 streams, selectable 360/480/720p, source fallback, seek, restart, fullscreen, device-local resume, episode-next action and watchlist backup export.
 - Film-specific attribution, license deed and publisher links. Original film credits remain intact. Poster thumbnails come from the official publisher; their display is scaled and cropped to fit cards. No endorsement is implied.
 - Installable web app: manifest, PNG/maskable/Apple icons, Android install prompt and iOS instructions. Offline navigation shell; videos require internet. Defaults to Home on launch.
