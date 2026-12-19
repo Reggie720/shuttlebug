@@ -780,5 +780,125 @@
     "source": "https://side-ways.net/en/episode4",
     "credit": "Sideways, Roving WebSeries \u2014 H\u00e9l\u00e8ne Bressoles & Beno\u00eet Cassegrain",
     "changes": "Complete publisher streaming encode with original interviews, soundtrack and credits. No synthetic narration or dub. Thumbnail is a resized film frame. Publisher English subtitle file copied unchanged where available."
+  },
+  {
+    "id": "lucky-texan-1934",
+    "title": "The Lucky Texan",
+    "description": "A young Texan and an old rancher strike gold, then find themselves facing trouble from bad men and a woman.",
+    "genre": "Western",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1934,
+    "duration": 3274.899,
+    "sources": [
+      {
+        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan_512kb.mp4",
+        "format": "mp4",
+        "label": "512kb MP4"
+      }
+    ],
+    "image": "https://archive.org/download/TheLuckyTexan/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright notice absent)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Lucky_Texan_(1934).webm",
+    "source": "https://archive.org/details/TheLuckyTexan",
+    "credit": "The Lucky Texan \u00b7 Directed by Robert N. Bradbury \u00b7 Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "the-stranger-1946",
+    "title": "The Stranger",
+    "description": "A war-crimes investigator closes in on a Nazi fugitive hiding in a quiet Connecticut town under a new identity.",
+    "genre": "Film Noir",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1946,
+    "duration": 5700,
+    "sources": [
+      {
+        "url": "https://archive.org/download/TheStranger_0/The_Stranger_512kb.mp4",
+        "format": "mp4",
+        "label": "512kb MP4"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Stranger_%281946_film_poster%29.jpg/960px-The_Stranger_%281946_film_poster%29.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Stranger_(1946)_by_Orson_Welles.webm",
+    "source": "https://archive.org/details/TheStranger_0",
+    "credit": "The Stranger \u00b7 Directed by Orson Welles \u00b7 International Pictures / RKO",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "west-of-the-divide-1934",
+    "title": "West of the Divide",
+    "description": "A cowboy takes on a false identity and joins a gang while uncovering the truth behind his father's death.",
+    "genre": "Western",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1934,
+    "duration": 3209.4,
+    "sources": [
+      {
+        "url": "https://archive.org/download/west_of_the_divide/west_of_the_divide_512kb.mp4",
+        "format": "mp4",
+        "label": "512kb MP4"
+      }
+    ],
+    "image": "https://archive.org/download/west_of_the_divide/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:West_of_the_Divide_(1934)_John_Wayne_Western.webm",
+    "source": "https://archive.org/details/west_of_the_divide",
+    "credit": "West of the Divide \u00b7 Directed by Robert N. Bradbury \u00b7 Monogram Pictures",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "man-from-utah-1934",
+    "title": "The Man from Utah",
+    "description": "A marshal sends John Weston undercover at a rodeo to investigate a string of suspicious rider deaths.",
+    "genre": "Western",
+    "kind": "Movies",
+    "added": "2026-12-19",
+    "contentRating": "",
+    "series": "",
+    "season": null,
+    "episode": null,
+    "year": 1934,
+    "duration": 3120,
+    "sources": [
+      {
+        "url": "https://archive.org/download/TheManFromUtah/TheManFromUtah_512kb.mp4",
+        "format": "mp4",
+        "label": "512kb MP4"
+      }
+    ],
+    "image": "https://archive.org/download/TheManFromUtah/__ia_thumb.jpg",
+    "subtitleTracks": [],
+    "captionCredit": "",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Man_From_Utah_(1934).webm",
+    "source": "https://archive.org/details/TheManFromUtah",
+    "credit": "The Man from Utah \u00b7 Directed by Robert N. Bradbury \u00b7 Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]

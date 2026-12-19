@@ -1,6 +1,6 @@
 {
-  "catalogCount": 22,
-  "rightsRegisterSHA256": "c3f22ebf4bda6cb45c1ba031ee7464beed36c6497a2f64b2f4449f2b37cf37f0",
+  "catalogCount": 26,
+  "rightsRegisterSHA256": "fb1d57e1401176a22eb6dce14236b2fc3334794181ee0d6184f892ca5971625e",
   "rightsEndpoint": "https://shuttlebug.onrender.com/compliance/rights-register.json",
   "paidAds": false,
   "testAdsDefault": false
