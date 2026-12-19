@@ -76,9 +76,23 @@ sub Main()
     m.sourceIndex = 0
     m.resumeAt = 43
     m.video.SetFocus = sub(value):end sub
+    m.adVideo = {visible:true,control:"",state:"playing",content:invalid}
+    m.adView = {visible:true}
+    m.adLabel = {visible:true,text:""}
+    m.adWatchdog = {control:""}
+    m.queuedLaunch = ""
+    m.adQueue = HouseAdQueue()
+    m.adQueueIndex = 0
+    m.adPending = "house1"
     m.mode = "ad"
     finishLocalAd()
-    require(m.video.control = "play" and m.video.visible,"film restarts after ad")
+    require(m.mode = "ad" and m.adPending = "house2","second local commercial follows first")
+    require(m.adVideo.content.url = "pkg:/media/finally-ready-ad-v2.mp4","second commercial is Finally Ready promo")
+    finishLocalAd()
+    require(m.mode = "ad" and m.adPending = "house1","third local commercial follows second")
+    require(m.adVideo.content.url = "pkg:/media/shuttlebug-music-promo.mp4","third commercial is Shuttlebug promo")
+    finishLocalAd()
+    require(m.mode = "video" and m.video.control = "play" and m.video.visible,"film resumes after three commercials")
     require(m.video.content.playStart = 43,"film resumes at saved bookmark")
     m.rows = [{items:[{id:"a"},{id:"b"}]},{items:[{id:"c"}]}]
     m.movies.rowItemFocused = [1,0]
