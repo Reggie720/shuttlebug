@@ -4,7 +4,7 @@ Owner requirement: Shuttlebug remains a self-contained service. Only add titles 
 
 ## Added to the Roku catalog on 2026-12-19
 
-Seven titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. The Roku build and device playback are still pending validation.
+Eight titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. The Roku build and device playback are still pending validation.
 
 - **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
 - **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
@@ -13,6 +13,7 @@ Seven titles are cleared in the Roku catalog with US public-domain review record
 - **The Dawn Rider (1935)** — Western; direct H.264 MP4 and US public-domain review recorded.
 - **The Star Packer (1934)** — Western; direct H.264 MP4 and US public-domain review recorded.
 - **Randy Rides Alone (1934)** — Western; direct H.264 MP4 and US public-domain review recorded.
+- **Gang Bullets (1938)** — gangster/crime film; the 1965 and 1966 official US copyright renewal volumes were manually checked and no renewal entry was found; direct H.264 MP4 recorded.
 - **Lady Gangster (1942)** — US public-domain gangster film found, but held out of the watchable Roku catalog because the Archive copy only exposes MPEG4/512kb MPEG4 options, not a verified H.264 stream.
 
 The public-domain findings above are for US distribution. Review territory-specific rights before making the channel available outside the United States.
@@ -26,7 +27,6 @@ The public-domain findings above are for US distribution. Review territory-speci
 
 ## Research holds — not watchable in Shuttlebug yet
 
-- **Gang Bullets (1938)** — Archive.org lists Public Domain and offers an H.264 MP4, but the renewal search surfaced so far is automated and explicitly says to verify before relying on it. Keep on hold pending manual confirmation of the 1938 copyright renewal record and the exact stream copy. Sources: https://archive.org/details/gang_bullets and https://publicreel.org/film/gang-bullets-1938
 - **Nosferatu (1922)** — underlying film is public domain, but one surfaced Internet Archive MP4 is a Blu-ray rip; its restoration, soundtrack and copy provenance need separate review. Do not use that copy until cleared. Source: https://archive.org/details/nosferatu-1922-by-f.-w.-murnau
 - **D.O.A. (1949)** — US public-domain status is indicated, but the currently verified Commons copy is OGV rather than Roku MP4. Find and verify a direct MP4 before adding. Source: https://commons.wikimedia.org/wiki/File:DOA,_1949.ogv
 - **The Great Train Robbery (1903)** — the film is public domain, but the Internet Archive copy found carries a CC BY-NC-SA license and a later soundtrack; that copy is not approved for commercial streaming. Find a separate rights-clear copy or leave out. Source: https://archive.org/details/TheGreatTrainRobbery_555
