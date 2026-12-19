@@ -508,5 +508,31 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "credit": "The Stranger · Directed by Orson Welles · International Pictures / RKO",
     "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "west-of-the-divide-1934",
+    "title": "West of the Divide",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "source": "https://archive.org/details/west_of_the_divide",
+    "rights": "https://commons.wikimedia.org/wiki/File:West_of_the_Divide_(1934)_John_Wayne_Western.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "West of the Divide · Directed by Robert N. Bradbury · Monogram Pictures",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
+  },
+  {
+    "id": "man-from-utah-1934",
+    "title": "The Man from Utah",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain because copyright was not renewed. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification.",
+    "source": "https://archive.org/details/TheManFromUtah",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Man_From_Utah_(1934).webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Man from Utah · Directed by Robert N. Bradbury · Lone Star Productions",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes."
   }
 ]
