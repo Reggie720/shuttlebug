@@ -4,7 +4,7 @@ Owner requirement: Shuttlebug remains a self-contained service. Only add titles 
 
 ## Added to the Roku catalog on 2026-12-19
 
-Eight titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. The Roku build and device playback are still pending validation.
+Eight titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. Roku CI validation passed in run 50542538334 with 30 cleared titles in the generated package. Actual Roku TV playback is still awaiting owner testing.
 
 - **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
 - **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
@@ -23,13 +23,16 @@ The public-domain findings above are for US distribution. Review territory-speci
 - **Dracula (1931)** — Do not stream before **2027-01-01**. The film remains under US copyright through 2026 and enters the US public domain on January 1, 2027. After that date, verify the exact film copy, soundtrack/restoration and Roku-compatible MP4 before adding. Sources: https://publicreel.org/film/9138 and https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/
 - **The Public Enemy (1931)** — classic James Cagney gangster film; US public-domain entry is January 1, 2027. Verify the exact stream and any edition-specific material after that date. Source: https://cspd.law.duke.edu/publicdomainday/2027
 - **Frankenstein (1931)** — adjacent classic-monster title; US public-domain entry is January 1, 2027. Verify the exact stream and edition-specific material after that date. Source: https://cspd.law.duke.edu/publicdomainday/2027
-- **Little Caesar (1931)** — US public domain since January 1, 2026 because its copyright was registered in 1930; find and verify a suitable direct MP4 and exact copy before adding. Source: https://commons.wikimedia.org/wiki/File:Little_Caesar_(1931).webm
+- **Little Caesar (1931)** — US public domain since January 1, 2026 because its copyright was registered in 1930; the Commons copy is AV1/Opus WebM with a 360p MPEG-4 transcode, not a verified Roku H.264 MP4. Find a suitable direct H.264 MP4 before adding. Source: https://commons.wikimedia.org/wiki/File:Little_Caesar_(1931).webm
+- **Smart Money (1931)** — classic Edward G. Robinson/James Cagney gangster picture; US public-domain entry is January 1, 2027. Verify the exact film copy and H.264 MP4 after that date.
 
 ## Research holds — not watchable in Shuttlebug yet
 
 - **Nosferatu (1922)** — underlying film is public domain, but one surfaced Internet Archive MP4 is a Blu-ray rip; its restoration, soundtrack and copy provenance need separate review. Do not use that copy until cleared. Source: https://archive.org/details/nosferatu-1922-by-f.-w.-murnau
 - **D.O.A. (1949)** — US public-domain status is indicated, but the currently verified Commons copy is OGV rather than Roku MP4. Find and verify a direct MP4 before adding. Source: https://commons.wikimedia.org/wiki/File:DOA,_1949.ogv
 - **The Great Train Robbery (1903)** — the film is public domain, but the Internet Archive copy found carries a CC BY-NC-SA license and a later soundtrack; that copy is not approved for commercial streaming. Find a separate rights-clear copy or leave out. Source: https://archive.org/details/TheGreatTrainRobbery_555
+- **The Doorway to Hell (1930)** — a strong early gangster candidate with a US public-domain Commons record and an Internet Archive MP4, but the exact MP4 codec has not been confirmed as H.264. Do not add until the stream format is verified. Source: https://commons.wikimedia.org/wiki/File:The_Doorway_to_Hell_(1930).webm
+- **The Big House (1930)** — related black-and-white crime/prison drama; Archive lists MP4 copies, but the exact source codec and source-copy details still need review. Do not add until verified.
 
 ## Operating rule
 
