@@ -1737,5 +1737,38 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsReviewDate": "2026-12-19",
     "legacyClassicReview": true,
     "rightsReviewNote": "Original 1938 registration LP8453 by Monogram Pictures Corp. was located. Manually searched the official Library of Congress Catalog of Copyright Entries motion-picture renewal volumes for 1965 Jan–June, 1965 July–December, 1966 Jan–June and 1966 July–December; no Gang Bullets renewal entry appears. Internet Archive identifies its 1938 source as Public Domain and offers a direct H.264 MP4. Cleared for US distribution; non-US territories and separately added materials require separate review. The selected Archive download is explicitly labeled H.264."
+  },
+  {
+    "id": "sagebrush-trail-1933",
+    "title": "Sagebrush Trail",
+    "year": 1933,
+    "duration": 3240,
+    "description": "Wrongly imprisoned for murder, John Brant escapes west and joins an outlaw gang, only to discover the real killer is among them.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/SagebrushTrail/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "H.264 MP4",
+        "url": "https://archive.org/download/SagebrushTrail/SagebrushTrail.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "Sagebrush Trail · Directed by Armand Schaefer · Lone Star Productions",
+    "source": "https://archive.org/details/SagebrushTrail",
+    "rights": "https://commons.wikimedia.org/wiki/File:Yakima_Canutt_stunt_in_Sagebrush_Trail.png",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:Yakima_Canutt_stunt_in_Sagebrush_Trail.png",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "legacyClassicReview": true,
+    "rightsReviewNote": "Internet Archive identifies the 1933 feature as Public Domain and provides a direct H.264 MP4 download. Wikimedia Commons documents a film frame as US public domain because copyright was not renewed. The selected source is the H.264 MP4. Cleared for US distribution; non-US territories require separate review. Roku device playback still needs owner testing."
   }
 ];
