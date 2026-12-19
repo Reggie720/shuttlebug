@@ -9,6 +9,8 @@ sub Main()
     m.top = {exitRequested:false,SetFocus:sub(value):end sub}
     m.video = {state:"playing",control:"",visible:true,position:30}
     m.adWatchdog = {control:""}
+    m.adQueue = []
+    m.adQueueIndex = 0
     m.mode = "video"
     require(onKeyEvent("play",true),"media key handled")
     require(m.video.control = "pause","pause command")
