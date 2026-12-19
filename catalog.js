@@ -307,7 +307,7 @@ window.SHUTTLEBUG_CATALOG = [
     "type": "Movies",
     "series": null,
     "episode": null,
-    "image": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/960px-Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg",
     "sources": [
       {
         "label": "Original WebM",
@@ -316,19 +316,20 @@ window.SHUTTLEBUG_CATALOG = [
     ],
     "cors": false,
     "captions": [],
-    "credit": "Blender Studio / Blender Foundation",
+    "credit": "(CC) Blender Foundation | studio.blender.org",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "rights": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
+    "rights": "https://studio.blender.org/projects/coffee-run/pages/licensing/",
     "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
     "rightsRecord": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
     "checked": "2026-11-16",
-    "added": "2026-11-16",
-    "changes": "Complete original short film with credits; no editorial changes.",
+    "added": "2026-12-19",
+    "changes": "Complete original film with original soundtrack and credits; no editorial changes. Source copy is the full Wikimedia Commons WebM.",
     "format": "short",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact complete Wikimedia Commons film copy marked CC BY 4.0 and Blender Studio's official licensing page, which permits commercial redistribution with attribution. Original soundtrack and credits retained; no dialogue, edits, narration or dub. Web playback source is WebM; not included in the native Roku MP4 catalog.",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "wingit",
@@ -677,9 +678,11 @@ window.SHUTTLEBUG_CATALOG = [
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode.",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "format": "episode",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact Blender publisher MP4 stream and original closing card. The closing card states CC BY 3.0; complete original film and credits retained. Original soundtrack preserved; no edits, narration or dub.",
+    "added": "2026-12-19",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "caminandes3",
@@ -716,9 +719,11 @@ window.SHUTTLEBUG_CATALOG = [
     "changes": "Complete film with original credits; no editorial changes. Publisher streaming encode.",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "format": "episode",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed the exact Blender publisher MP4 stream and original closing card. The closing card states CC BY 4.0; complete original film and credits retained. Original soundtrack preserved; no edits, narration or dub.",
+    "added": "2026-12-19",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "valkaama",
