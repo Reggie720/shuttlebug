@@ -778,13 +778,13 @@ window.SHUTTLEBUG_CATALOG = [
     "credit": "Pepper & Carrot · Morevna Project · Based on the webcomic by David Revoy",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights": "https://morevnaproject.itch.io/peppercarrot-motion-comic",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-3/",
     "language": "English",
     "duration": 205.056,
     "source": "https://archive.org/details/pepper-carrot-episode-3-the-secret-ingredients-english",
-    "rightsRecord": "https://archive.org/metadata/pepper-carrot-episode-3-the-secret-ingredients-english",
-    "checked": "2026-11-16",
-    "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts.",
+    "rightsRecord": "https://morevnaproject.org/pepper-and-carrot/episode-3/",
+    "checked": "2026-12-19",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
     "sources": [
       {
         "label": "1080p",
@@ -795,9 +795,11 @@ window.SHUTTLEBUG_CATALOG = [
     "captions": [],
     "image": "/media/library/pepper3.jpg",
     "format": "episode",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page and publisher release description confirming CC BY-SA 4.0, plus the exact English MP4 archive copy and runtime. Original English voice track, music and credits retained; no edits or dub.",
+    "added": "2026-12-19",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "pepper4",
@@ -811,13 +813,13 @@ window.SHUTTLEBUG_CATALOG = [
     "credit": "Pepper & Carrot · Morevna Project · Based on the webcomic by David Revoy",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights": "https://morevnaproject.itch.io/peppercarrot-motion-comic",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-4/",
     "language": "English",
     "duration": 215.042,
     "source": "https://archive.org/details/pepper-carrot-episode-4-stroke-of-genius-1080p",
-    "rightsRecord": "https://archive.org/metadata/pepper-carrot-episode-4-stroke-of-genius-1080p",
-    "checked": "2026-11-16",
-    "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts.",
+    "rightsRecord": "https://morevnaproject.org/pepper-and-carrot/episode-4/",
+    "checked": "2026-12-19",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
     "sources": [
       {
         "label": "1080p",
@@ -828,9 +830,11 @@ window.SHUTTLEBUG_CATALOG = [
     "captions": [],
     "image": "/media/library/pepper4.jpg",
     "format": "episode",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page and publisher release description confirming CC BY-SA 4.0, plus the exact English MP4 archive copy and runtime. Original English voice track, music and credits retained; no edits or dub.",
+    "added": "2026-12-19",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "pepper6",
@@ -844,13 +848,13 @@ window.SHUTTLEBUG_CATALOG = [
     "credit": "Pepper & Carrot · Morevna Project · Based on the webcomic by David Revoy",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights": "https://morevnaproject.itch.io/peppercarrot-motion-comic",
+    "rights": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
     "language": "English",
     "duration": 454.938,
     "source": "https://archive.org/details/pepper-and-carrot-ep6-v1",
-    "rightsRecord": "https://archive.org/metadata/pepper-and-carrot-ep6-v1",
-    "checked": "2026-11-16",
-    "changes": "Complete film with original credits. Internet Archive streaming encode; thumbnail is a cropped frame. No editorial cuts.",
+    "rightsRecord": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+    "checked": "2026-12-19",
+    "changes": "Complete original English motion-comic episode with original voice track, soundtrack and credits; no editorial cuts, new narration or dub.",
     "sources": [
       {
         "label": "1080p",
@@ -861,9 +865,11 @@ window.SHUTTLEBUG_CATALOG = [
     "captions": [],
     "image": "/media/library/pepper6.jpg",
     "format": "episode",
-    "rightsStatus": "hold",
-    "rightsReviewDate": "2026-11-19",
-    "rightsReviewNote": "Temporarily unavailable pending primary-source, soundtrack, attribution and exact streaming-copy verification."
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Reviewed Morevna Project's official episode page confirming CC BY-SA 4.0, its published music-permission clarification, soundtrack and English cast credits, plus the exact English MP4 archive copy and runtime. Original voices, soundtrack and credits retained; no edits or dub.",
+    "added": "2026-12-19",
+    "collection": "new-2026-12-19"
   },
   {
     "id": "spring",
