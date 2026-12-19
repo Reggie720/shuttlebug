@@ -4,7 +4,7 @@ Owner requirement: Shuttlebug remains a self-contained service. Only add titles 
 
 ## Added to the Roku catalog on 2026-12-19
 
-Eight titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. Roku CI validation passed in run 50542538334 with 30 cleared titles in the generated package. Actual Roku TV playback is still awaiting owner testing.
+Nine titles are cleared in the Roku catalog with US public-domain review records and direct H.264 MP4 sources. Lady Gangster remains in the master catalog on hold until its stream codec is verified. Roku CI validation passed in run 50542659303 with 30 cleared titles; this new Sagebrush Trail addition is in the next build. Actual Roku TV playback is still awaiting owner testing. Actual Roku TV playback is still awaiting owner testing.
 
 - **The Lucky Texan (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
 - **West of the Divide (1934)** — Western; Internet Archive item identifies the film as Public Domain and exposes a direct H.264 MP4.
@@ -14,6 +14,7 @@ Eight titles are cleared in the Roku catalog with US public-domain review record
 - **The Star Packer (1934)** — Western; direct H.264 MP4 and US public-domain review recorded.
 - **Randy Rides Alone (1934)** — Western; direct H.264 MP4 and US public-domain review recorded.
 - **Gang Bullets (1938)** — gangster/crime film; the 1965 and 1966 official US copyright renewal volumes were manually checked and no renewal entry was found; direct H.264 MP4 recorded.
+- **Sagebrush Trail (1933)** — Western starring John Wayne; public-domain rights record and direct H.264 MP4 recorded.
 - **Lady Gangster (1942)** — US public-domain gangster film found, but held out of the watchable Roku catalog because the Archive copy only exposes MPEG4/512kb MPEG4 options, not a verified H.264 stream.
 
 The public-domain findings above are for US distribution. Review territory-specific rights before making the channel available outside the United States.
