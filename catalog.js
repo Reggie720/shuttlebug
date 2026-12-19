@@ -1440,5 +1440,69 @@ window.SHUTTLEBUG_CATALOG = [
     "rightsStatus": "reviewed",
     "rightsReviewDate": "2026-11-19",
     "rightsReviewNote": "Publisher license page reviewed; original credits and linked license retained. No endorsement implied."
+  },
+  {
+    "id": "lucky-texan-1934",
+    "title": "The Lucky Texan",
+    "year": 1934,
+    "duration": 3274.899,
+    "description": "A young Texan and an old rancher strike gold, then find themselves facing trouble from bad men and a woman.",
+    "type": "Movies",
+    "genre": "Western",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://archive.org/download/TheLuckyTexan/__ia_thumb.jpg",
+    "sources": [
+      {
+        "label": "512kb MP4",
+        "url": "https://archive.org/download/TheLuckyTexan/TheLuckyTexan_512kb.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "The Lucky Texan · Directed by Robert N. Bradbury · Lone Star Productions",
+    "source": "https://archive.org/details/TheLuckyTexan",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Lucky_Texan_(1934).webm",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:The_Lucky_Texan_(1934).webm",
+    "license": "US Public Domain (copyright notice absent)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1934 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain (no notice). Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
+  },
+  {
+    "id": "the-stranger-1946",
+    "title": "The Stranger",
+    "year": 1946,
+    "duration": 5700,
+    "description": "A war-crimes investigator closes in on a Nazi fugitive hiding in a quiet Connecticut town under a new identity.",
+    "type": "Movies",
+    "genre": "Film Noir",
+    "series": null,
+    "episode": null,
+    "format": "feature",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Stranger_%281946_film_poster%29.jpg/960px-The_Stranger_%281946_film_poster%29.jpg",
+    "sources": [
+      {
+        "label": "512kb MP4",
+        "url": "https://archive.org/download/TheStranger_0/The_Stranger_512kb.mp4"
+      }
+    ],
+    "cors": false,
+    "captions": [],
+    "credit": "The Stranger · Directed by Orson Welles · International Pictures / RKO",
+    "source": "https://archive.org/details/TheStranger_0",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Stranger_(1946)_by_Orson_Welles.webm",
+    "rightsRecord": "https://commons.wikimedia.org/wiki/File:The_Stranger_(1946)_by_Orson_Welles.webm",
+    "license": "US Public Domain (copyright not renewed)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Complete original black-and-white feature with original soundtrack and credits; no editorial changes.",
+    "added": "2026-12-19",
+    "rightsStatus": "reviewed",
+    "rightsReviewDate": "2026-12-19",
+    "rightsReviewNote": "Internet Archive item identifies the 1946 feature as Public Domain and provides a direct 512kb MPEG-4 file. Wikimedia Commons records the film as US public domain due to copyright nonrenewal. Cleared for US distribution; territorial rights outside the United States require separate review. Roku playback still requires device verification."
   }
 ];
