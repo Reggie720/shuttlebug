@@ -28,6 +28,10 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=moderate
       - run: npm run build
+      - name: Install ffprobe for live media checks
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Probe every packaged movie and episode source
+        run: python3 tools/probe_media.py
       - run: npm test
       - name: Commit refreshed Roku catalog and developer package
         env:
