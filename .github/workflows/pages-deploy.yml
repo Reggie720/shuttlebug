@@ -1,0 +1,46 @@
+name: Shuttlebug free GitHub Pages hosting
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: shuttlebug-pages
+  cancel-in-progress: true
+
+jobs:
+  validate-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out existing Shuttlebug site
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install existing test dependencies
+        run: npm ci
+      - name: Run existing Shuttlebug validation suite
+        run: npm test
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload the existing static site without rebuilding it
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to free GitHub Pages hosting
+        id: deployment
+        uses: actions/deploy-pages@v4
