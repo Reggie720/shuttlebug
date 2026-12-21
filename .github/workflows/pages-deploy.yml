@@ -37,6 +37,8 @@ jobs:
         run: npm test
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload the existing static site without rebuilding it
         uses: actions/upload-pages-artifact@v3
         with:
